@@ -6,6 +6,8 @@ authors:
     given-names: "Banu"
     affiliation: "Eskişehir Technical University"
 license: MIT
+doi: "10.5281/zenodo.25627555"
+repository-code: "https://github.com/bicmen-design/CA-ISOP-TR180"
 version: "1.0"
 preferred-citation:
   type: article

@@ -1,5 +1,7 @@
 # CA-ISOP / TR-180: Carbon-aware internet shopping optimisation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25627555.svg)](https://doi.org/10.5281/zenodo.25627555)
+
 Code, benchmark instances and complete results for the paper
 
 > B. İçmen Erdem. *Carbon-aware multi-platform internet shopping with depot sourcing and parcel consolidation: an exact benchmark and a memetic NSGA-II with an exact packing decoder.* Submitted to *Soft Computing*, 2026. (Reference and DOI will be added on publication.)
@@ -18,7 +20,7 @@ last-mile transport) are minimised simultaneously.
 | `results/augmecon/` | AUGMECON fronts, payoff tables and logs (`results_FINAL_180`), approximate grids of the six pilot instances (`results_APPROX_PILOT_12`) |
 | `results/final_runs/` | Final runs of all four algorithms (17,280 runs): `runs.csv` per algorithm and the per-instance analysis (`final_problem.csv`, `final_augmecon.csv`, `final_ozet.csv`, `carbon_extreme_full.csv`) |
 | `results/paper_data/` | The CSV files from which every table and figure of the paper is generated, the Gurobi audit (`audit_part*.csv`) and its logs |
-| Zenodo archive | Every exported front and the minimum-carbon solution of every final run (`zenodo_final_runs.zip`, 740 MB unpacked), and the MIP starts of the AUGMECON runs (`zenodo_augmecon_mip_starts.zip`): DOI [to be added] |
+| Zenodo archive | Every exported front and the minimum-carbon solution of every final run (`final_runs_full.zip`, `final_runs_plain.zip`, `final_runs_moeadE.zip`, `final_runs_moeadT.zip`; 740 MB unpacked), and the MIP starts of the AUGMECON runs (`zenodo_augmecon_mip_starts.zip`): [10.5281/zenodo.25627555](https://doi.org/10.5281/zenodo.25627555) |
 
 Instance names read `tr_n{products}_m{platforms}_r{depots per platform}_k{parcel slots}_l{shipment slots}_s{seed}`.
 
@@ -38,7 +40,7 @@ python run_batch.py --problems tr_n40_m10_r2_k10_l5_s53 --seeds 1001 --out resul
 python final_kosu.py plan --parts K
 python final_kosu.py calistir --part k/K --workers 6
 python final_kosu.py birlestir <folders of all parts> --out final
-# (to re-analyse the published runs, unpack zenodo_final_runs.zip into a folder named final)
+# (to re-analyse the published runs, unpack the four final_runs_*.zip archives into a folder named final)
 python final_kosu.py analiz --out final --final ../results/augmecon/results_FINAL_180 --pilot ../results/augmecon/results_APPROX_PILOT_12
 
 # parameter sensitivity and ablation (tuning set of 12 instances)
