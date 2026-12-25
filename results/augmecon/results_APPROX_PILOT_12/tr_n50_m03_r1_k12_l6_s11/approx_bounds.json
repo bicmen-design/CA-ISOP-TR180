@@ -1,0 +1,66 @@
+{
+  "warning": "EXPLORED EPSILON RANGE BASED ON FEASIBLE INCUMBENTS; NOT CERTIFIED IDEAL/NADIR",
+  "design": {
+    "carbon_levels": [
+      4.177478,
+      5.472502765000001,
+      6.7675275300000015
+    ],
+    "time_levels": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "carbon_range": 2.5900495300000017,
+    "time_range": 2.0,
+    "grid": [
+      {
+        "point_id": "grid_0001",
+        "epsilon_carbon": 4.177478,
+        "epsilon_time": 1.0
+      },
+      {
+        "point_id": "grid_0002",
+        "epsilon_carbon": 5.472502765000001,
+        "epsilon_time": 1.0
+      },
+      {
+        "point_id": "grid_0003",
+        "epsilon_carbon": 6.7675275300000015,
+        "epsilon_time": 1.0
+      },
+      {
+        "point_id": "grid_0004",
+        "epsilon_carbon": 4.177478,
+        "epsilon_time": 2.0
+      },
+      {
+        "point_id": "grid_0005",
+        "epsilon_carbon": 5.472502765000001,
+        "epsilon_time": 2.0
+      },
+      {
+        "point_id": "grid_0006",
+        "epsilon_carbon": 6.7675275300000015,
+        "epsilon_time": 2.0
+      },
+      {
+        "point_id": "grid_0007",
+        "epsilon_carbon": 4.177478,
+        "epsilon_time": 3.0
+      },
+      {
+        "point_id": "grid_0008",
+        "epsilon_carbon": 5.472502765000001,
+        "epsilon_time": 3.0
+      },
+      {
+        "point_id": "grid_0009",
+        "epsilon_carbon": 6.7675275300000015,
+        "epsilon_time": 3.0
+      }
+    ],
+    "source": "FEASIBLE_INCUMBENT_APPROX_PAYOFF_NOT_CERTIFIED"
+  },
+  "initial_gap": "0.030002206429118373"
+}

@@ -1,0 +1,78 @@
+{
+  "pilot_id": "AUGMECON-APPROX-PAYOFF-12-v1",
+  "instance": "tr_n20_m10_r2_k6_l3_s71",
+  "case": {
+    "instance": "tr_n20_m10_r2_k6_l3_s71",
+    "size": "20",
+    "platforms": "10",
+    "depots_per_platform": "2",
+    "seed": "71",
+    "stratum": "intermediate",
+    "carbon_primary_status": "TIME_LIMIT",
+    "carbon_primary_gap": "0.09961693146003552",
+    "carbon_primary_runtime_s": "360.0810000896454",
+    "carbon_anchor_status": "TIME_LIMIT",
+    "carbon_incumbent_kg": "2.7316600749999997",
+    "carbon_primary_best_bound_kg": "2.4595404805366097",
+    "original_grid_available": "False"
+  },
+  "grid": [
+    {
+      "point_id": "grid_0001",
+      "epsilon_carbon": 2.7316600749999997,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0002",
+      "epsilon_carbon": 3.6444374899999996,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0003",
+      "epsilon_carbon": 4.5572149049999995,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0004",
+      "epsilon_carbon": 2.7316600749999997,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0005",
+      "epsilon_carbon": 3.6444374899999996,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0006",
+      "epsilon_carbon": 4.5572149049999995,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0007",
+      "epsilon_carbon": 2.7316600749999997,
+      "epsilon_time": 3.0
+    },
+    {
+      "point_id": "grid_0008",
+      "epsilon_carbon": 3.6444374899999996,
+      "epsilon_time": 3.0
+    },
+    {
+      "point_id": "grid_0009",
+      "epsilon_carbon": 4.5572149049999995,
+      "epsilon_time": 3.0
+    }
+  ],
+  "grid_time_limits": [
+    120.0,
+    1080.0
+  ],
+  "threads": 4,
+  "mip_gap": 0.001,
+  "rho": 0.0001,
+  "model_sha256": "5c0429b16dcbf32b81ad3fbfd9b04e6b072d1ff625448860c982fae2c372ee72",
+  "pilot_script_sha256": "d7360864fd9897a9db3ee93615534d1297a5d82d77b0f35000dbf159aafd80e0",
+  "helper_sha256": "33a168be4047d9c2b222ab0ef9626081449354ec08fd423d441b34fb7a1f7d7a",
+  "input_sha256": "8033c1bd6019747b0c55e9d8b4c21048b0cd25e5b94c1dcd117340da374f6593",
+  "settings_digest": "cb6adc73216c4e2e14ffacbd7d339c9dbf552fad052847e777ef5a1b442b3d2f"
+}

@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "point_id": "grid_0003",
+    "kind": "grid",
+    "primary": "cost",
+    "epsilon_carbon": 2.4700486450000003,
+    "epsilon_time": 1.0,
+    "status": "OPTIMAL",
+    "status_code": 2,
+    "solutions": 5,
+    "runtime_s": 0.13199996948242188,
+    "mip_gap": 6.584133304457637e-11,
+    "best_bound": 17951.98999881802,
+    "cost": 17951.99,
+    "carbon": 2.470048645,
+    "time": 1.0,
+    "packaging_carbon": 2.15,
+    "transport_carbon": 0.3200486450000001,
+    "variables": 2433,
+    "constraints": 5697,
+    "solution_file": ""
+  },
+  "purchase": [
+    {
+      "item": 0,
+      "platform": 9,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 1,
+      "platform": 0,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 1,
+      "platform": 9,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 2,
+      "platform": 4,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 3,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 4,
+      "platform": 9,
+      "depot": 0,
+      "qty": 1
+    }
+  ],
+  "parcels": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "1": 2,
+        "3": 1
+      },
+      "weight_g": 941.0,
+      "billable_g": 1400.0
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "parcel": 0,
+      "box": "large",
+      "shipment": 0,
+      "contents": {
+        "2": 2
+      },
+      "weight_g": 2100.0,
+      "billable_g": 6700.0
+    },
+    {
+      "platform": 9,
+      "depot": 0,
+      "parcel": 0,
+      "box": "oversize",
+      "shipment": 0,
+      "contents": {
+        "0": 1,
+        "1": 1,
+        "4": 1
+      },
+      "weight_g": 5960.0,
+      "billable_g": 50000.0
+    }
+  ],
+  "shipments": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 9,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    }
+  ]
+}

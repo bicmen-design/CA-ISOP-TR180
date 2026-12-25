@@ -1,0 +1,5 @@
+﻿instance,point_id,source,cost,carbon,actual_time,status
+tr_n50_m03_r1_k12_l6_s11,anchor_time,anchor_incumbent,238274.0,6.767527530000001,1.0,OPTIMAL
+tr_n50_m03_r1_k12_l6_s11,grid_0005,approx_epsilon_grid,238532.0,5.462320225000001,1.0,TIME_LIMIT
+tr_n50_m03_r1_k12_l6_s11,grid_0002,approx_epsilon_grid,238554.0,5.458030224999999,1.0,TIME_LIMIT
+tr_n50_m03_r1_k12_l6_s11,grid_0007,approx_epsilon_grid,249872.0,4.177477999999999,1.0,TIME_LIMIT

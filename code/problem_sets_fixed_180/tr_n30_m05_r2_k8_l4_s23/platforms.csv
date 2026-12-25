@@ -1,0 +1,6 @@
+﻿platform,profile_name,base_fee_tl,free_shipping_threshold_tl,discount_threshold_tl,discount_rate,coupon_threshold_tl,coupon_tl,evidence_source
+0,Trendyol_observed_profile,59.99,350.0,1000000000000,0.0,1000000000000,0.0,C01
+1,Amazon_TR_observed_profile,49.9,500.0,1000000000000,0.0,1000000000000,0.0,C02
+2,Hepsiburada_seller_profile_A,49.9,300.0,1000000000000,0.0,1000000000000,0.0,C03
+3,Hepsiburada_seller_profile_B,49.9,3000.0,1000000000000,0.0,1000000000000,0.0,C04
+4,synthetic_profile_4,49.9,300.0,1000000000000,0.0,1000000000000,0.0,SYNTHETIC_PROFILE

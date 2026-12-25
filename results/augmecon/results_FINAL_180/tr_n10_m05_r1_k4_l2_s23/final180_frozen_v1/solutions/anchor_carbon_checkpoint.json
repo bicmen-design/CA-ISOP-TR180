@@ -1,0 +1,56 @@
+{
+  "semantics": "AUGMECON-LEX-ANCHORS-v1.4-resumable-stages",
+  "primary": "carbon",
+  "order": [
+    "carbon",
+    "cost",
+    "time"
+  ],
+  "certified_stages": [
+    {
+      "stage": 1,
+      "objective": "carbon",
+      "status": "OPTIMAL",
+      "status_code": 2,
+      "runtime_s": 1.312999963760376,
+      "solutions": 10,
+      "value": 2.26930572,
+      "mip_gap": 0.0,
+      "best_bound": 2.2693057199999997
+    },
+    {
+      "stage": 2,
+      "objective": "cost",
+      "status": "OPTIMAL",
+      "status_code": 2,
+      "runtime_s": 2.9059998989105225,
+      "solutions": 1,
+      "value": 32280.0,
+      "mip_gap": 0.0009603469640645487,
+      "best_bound": 32249.0
+    },
+    {
+      "stage": 3,
+      "objective": "time",
+      "status": "OPTIMAL",
+      "status_code": 2,
+      "runtime_s": 0.125,
+      "solutions": 2,
+      "value": 1.0,
+      "mip_gap": 0.0,
+      "best_bound": 1.0
+    }
+  ],
+  "cumulative_runtime_s": 4.343999862670898,
+  "last_attempt": {
+    "stage": 3,
+    "objective": "time",
+    "status": "OPTIMAL",
+    "status_code": 2,
+    "runtime_s": 0.125,
+    "solutions": 2,
+    "value": 1.0,
+    "mip_gap": 0.0,
+    "best_bound": 1.0
+  }
+}

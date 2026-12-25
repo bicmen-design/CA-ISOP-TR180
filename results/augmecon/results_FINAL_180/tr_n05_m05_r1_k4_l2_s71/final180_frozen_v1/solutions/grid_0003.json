@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "point_id": "grid_0003",
+    "kind": "grid",
+    "primary": "cost",
+    "epsilon_carbon": 1.098999085,
+    "epsilon_time": 1.0,
+    "status": "OPTIMAL",
+    "status_code": 2,
+    "solutions": 3,
+    "runtime_s": 0.03600001335144043,
+    "mip_gap": 1.096647059251228e-09,
+    "best_bound": 12114.899984095871,
+    "cost": 12114.9,
+    "carbon": 1.090786435,
+    "time": 1.0,
+    "packaging_carbon": 0.56,
+    "transport_carbon": 0.5307864349999999,
+    "variables": 1218,
+    "constraints": 2852,
+    "solution_file": ""
+  },
+  "purchase": [
+    {
+      "item": 0,
+      "platform": 0,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 1,
+      "platform": 3,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 2,
+      "platform": 1,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 3,
+      "platform": 0,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 3,
+      "platform": 1,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 4,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    }
+  ],
+  "parcels": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "parcel": 0,
+      "box": "large",
+      "shipment": 0,
+      "contents": {
+        "0": 3,
+        "3": 3,
+        "4": 1
+      },
+      "weight_g": 11015.0,
+      "billable_g": 11015.0
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 0,
+      "box": "medium",
+      "shipment": 0,
+      "contents": {
+        "3": 2
+      },
+      "weight_g": 6480.0,
+      "billable_g": 6480.0
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 1,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "2": 1
+      },
+      "weight_g": 266.0,
+      "billable_g": 1400.0
+    },
+    {
+      "platform": 3,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "1": 1
+      },
+      "weight_g": 78.0,
+      "billable_g": 1400.0
+    }
+  ],
+  "shipments": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 3,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    }
+  ]
+}

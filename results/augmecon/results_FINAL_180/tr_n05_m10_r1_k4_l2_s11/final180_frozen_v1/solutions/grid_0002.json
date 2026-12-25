@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "point_id": "grid_0002",
+    "kind": "grid",
+    "primary": "cost",
+    "epsilon_carbon": 0.3423156475,
+    "epsilon_time": 1.0,
+    "status": "OPTIMAL",
+    "status_code": 2,
+    "solutions": 1,
+    "runtime_s": 0.10499978065490723,
+    "mip_gap": 0.0,
+    "best_bound": 17808.999949999998,
+    "cost": 17809.0,
+    "carbon": 0.29113900000000004,
+    "time": 1.0,
+    "packaging_carbon": 0.28,
+    "transport_carbon": 0.011139,
+    "variables": 2433,
+    "constraints": 5697,
+    "solution_file": ""
+  },
+  "purchase": [
+    {
+      "item": 0,
+      "platform": 4,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 1,
+      "platform": 1,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 2,
+      "platform": 4,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 3,
+      "platform": 1,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 4,
+      "platform": 1,
+      "depot": 0,
+      "qty": 1
+    }
+  ],
+  "parcels": [
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "1": 2,
+        "3": 2,
+        "4": 1
+      },
+      "weight_g": 737.0,
+      "billable_g": 1400.0
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "0": 1
+      },
+      "weight_g": 532.0,
+      "billable_g": 1400.0
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "parcel": 1,
+      "box": "medium",
+      "shipment": 0,
+      "contents": {
+        "0": 2,
+        "2": 2
+      },
+      "weight_g": 2444.0,
+      "billable_g": 3100.0
+    }
+  ],
+  "shipments": [
+    {
+      "platform": 1,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    }
+  ]
+}

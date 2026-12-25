@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "point_id": "grid_0005",
+    "kind": "grid",
+    "primary": "cost",
+    "epsilon_carbon": 2.7106699174999997,
+    "epsilon_time": 3.0,
+    "status": "TIME_LIMIT",
+    "status_code": 9,
+    "solutions": 10,
+    "runtime_s": 120.0090000629425,
+    "mip_gap": 0.004671194072165299,
+    "best_bound": 60571.72981316674,
+    "cost": 60856.0,
+    "carbon": 2.70835192,
+    "time": 3.0,
+    "packaging_carbon": 2.2199999999999998,
+    "transport_carbon": 0.4883519200000001,
+    "variables": 2893,
+    "constraints": 6032,
+    "solution_file": ""
+  },
+  "purchase": [
+    {
+      "item": 0,
+      "platform": 4,
+      "depot": 0,
+      "qty": 4
+    },
+    {
+      "item": 1,
+      "platform": 1,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 2,
+      "platform": 1,
+      "depot": 0,
+      "qty": 4
+    },
+    {
+      "item": 3,
+      "platform": 4,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 4,
+      "platform": 1,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 5,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 6,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 7,
+      "platform": 1,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 8,
+      "platform": 3,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 9,
+      "platform": 4,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 10,
+      "platform": 0,
+      "depot": 0,
+      "qty": 4
+    },
+    {
+      "item": 11,
+      "platform": 4,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 12,
+      "platform": 3,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 13,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 13,
+      "platform": 3,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 13,
+      "platform": 4,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 14,
+      "platform": 4,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 15,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 15,
+      "platform": 2,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 16,
+      "platform": 1,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 17,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 18,
+      "platform": 1,
+      "depot": 0,
+      "qty": 4
+    },
+    {
+      "item": 19,
+      "platform": 2,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 19,
+      "platform": 3,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 19,
+      "platform": 4,
+      "depot": 0,
+      "qty": 1
+    }
+  ],
+  "parcels": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "parcel": 0,
+      "box": "medium",
+      "shipment": 0,
+      "contents": {
+        "5": 1,
+        "6": 1,
+        "10": 4,
+        "13": 1,
+        "15": 1,
+        "17": 1
+      },
+      "weight_g": 4529.0,
+      "billable_g": 4529.0
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 0,
+      "box": "oversize",
+      "shipment": 0,
+      "contents": {
+        "1": 1,
+        "2": 4,
+        "4": 1,
+        "7": 1,
+        "16": 2,
+        "18": 4
+      },
+      "weight_g": 15760.0,
+      "billable_g": 50000.0
+    },
+    {
+      "platform": 2,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "15": 1,
+        "19": 1
+      },
+      "weight_g": 575.0,
+      "billable_g": 1400.0
+    },
+    {
+      "platform": 3,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "8": 1,
+        "12": 2,
+        "13": 1,
+        "19": 3
+      },
+      "weight_g": 2643.0,
+      "billable_g": 2643.0
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "parcel": 0,
+      "box": "medium",
+      "shipment": 0,
+      "contents": {
+        "0": 4,
+        "3": 1,
+        "9": 1,
+        "11": 3,
+        "13": 3,
+        "14": 1,
+        "19": 1
+      },
+      "weight_g": 2925.0,
+      "billable_g": 3100.0
+    }
+  ],
+  "shipments": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "shipment": 0,
+      "service": "economy"
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 2,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 3,
+      "depot": 0,
+      "shipment": 0,
+      "service": "standard"
+    },
+    {
+      "platform": 4,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    }
+  ]
+}

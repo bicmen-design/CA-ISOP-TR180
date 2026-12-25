@@ -1,0 +1,69 @@
+{
+  "signature": "10a9f3ab6eb8",
+  "instance": "tr_n10_m10_r2_k4_l2_s37",
+  "dataset_hash": "75ea5c9aa7bb0c35e7b75f51565f14a45de63a00df111fdd133f4970d0c4bdd7",
+  "carbon_levels": 3,
+  "time_levels": 3,
+  "rho": 0.0001,
+  "mip_gap": 0.001,
+  "seed": 37,
+  "fix_abs_tol": 1e-06,
+  "fix_rel_tol": 1e-07,
+  "carbon_obj_scale": 1.0,
+  "numeric_focus": 0,
+  "runner_semantics": "AUGMECON-LEX-ANCHORS-v1.4-resumable-stages",
+  "instance_config": {
+    "schema_version": "AUG-TR-v1",
+    "benchmark_version": "TR-GEO-SHOP-v2.2",
+    "seed": 37,
+    "geography": "mixed",
+    "n_products": 10,
+    "n_platforms": 10,
+    "depots_per_platform": 2,
+    "parcel_slots_per_depot": 4,
+    "shipment_slots_per_depot": 2,
+    "shipment_capacity_parcels": 2,
+    "urban_scenario": "base",
+    "urban_distance_km": 3.75,
+    "objective_order": [
+      "cost",
+      "carbon",
+      "time"
+    ],
+    "augmecon_design": {
+      "primary": "cost",
+      "carbon_levels": 3,
+      "time_levels": 3,
+      "payoff_solves": 3,
+      "grid_solves": 9
+    },
+    "time_budget": {
+      "instance_seconds": 300,
+      "subproblem_seconds": 25
+    },
+    "data_limitations": {
+      "stocks": "synthetic",
+      "cross_platform_prices": "observed-reference anchored lognormal scenarios; sigma=.06; clipped [.80,1.25]",
+      "delivery_times": "synthetic distance-band rule",
+      "carbon_factors": "linehaul and last-mile WTW proxies separated; not Turkey-measured",
+      "kgm_distances": "conversation-transcribed; original workbook absent",
+      "urban_distance": "derived from six user-captured Google Maps routes"
+    }
+  },
+  "attempts": [
+    {
+      "seconds": 240.0,
+      "instance_seconds": 1200.0,
+      "threads": 4,
+      "anchors_only": true,
+      "resume": true
+    },
+    {
+      "seconds": 45.0,
+      "instance_seconds": 405.0,
+      "threads": 4,
+      "anchors_only": false,
+      "resume": true
+    }
+  ]
+}

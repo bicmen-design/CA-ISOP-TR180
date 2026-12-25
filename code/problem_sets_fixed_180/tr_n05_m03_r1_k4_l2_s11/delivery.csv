@@ -1,0 +1,10 @@
+﻿platform,depot,service,lead_time_days
+0,0,economy,3
+0,0,standard,2
+0,0,express,1
+1,0,economy,3
+1,0,standard,2
+1,0,express,1
+2,0,economy,3
+2,0,standard,2
+2,0,express,1

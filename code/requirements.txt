@@ -1,0 +1,3 @@
+numpy>=1.24
+scipy>=1.11      # HiGHS MIP (packing fallback, lower bound, solution export)
+# gurobipy       # optional, only for audit_gurobi.py

@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "point_id": "anchor_carbon",
+    "objective": "carbon",
+    "lexicographic_order": [
+      "carbon",
+      "cost",
+      "time"
+    ],
+    "lexicographic_stages": [
+      {
+        "stage": 1,
+        "objective": "carbon",
+        "status": "OPTIMAL",
+        "status_code": 2,
+        "runtime_s": 0.7850000858306885,
+        "solutions": 9,
+        "value": 0.29113900000000004,
+        "mip_gap": 0.0,
+        "best_bound": 0.29113900000000004
+      },
+      {
+        "stage": 2,
+        "objective": "cost",
+        "status": "OPTIMAL",
+        "status_code": 2,
+        "runtime_s": 0.6779999732971191,
+        "solutions": 4,
+        "value": 17222.0,
+        "mip_gap": 0.0,
+        "best_bound": 17222.0
+      },
+      {
+        "stage": 3,
+        "objective": "time",
+        "status": "OPTIMAL",
+        "status_code": 2,
+        "runtime_s": 0.10199999809265137,
+        "solutions": 2,
+        "value": 1.0,
+        "mip_gap": 0.0,
+        "best_bound": 1.0
+      }
+    ],
+    "certified": true,
+    "reused_certified_stages": 0,
+    "cost": 17222.0,
+    "carbon": 0.291139,
+    "time": 1.0,
+    "packaging_carbon": 0.28,
+    "transport_carbon": 0.011139
+  },
+  "purchase": [
+    {
+      "item": 0,
+      "platform": 1,
+      "depot": 0,
+      "qty": 3
+    },
+    {
+      "item": 1,
+      "platform": 0,
+      "depot": 1,
+      "qty": 2
+    },
+    {
+      "item": 2,
+      "platform": 0,
+      "depot": 1,
+      "qty": 2
+    },
+    {
+      "item": 3,
+      "platform": 0,
+      "depot": 1,
+      "qty": 2
+    },
+    {
+      "item": 4,
+      "platform": 1,
+      "depot": 0,
+      "qty": 1
+    }
+  ],
+  "parcels": [
+    {
+      "platform": 0,
+      "depot": 1,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "1": 2,
+        "2": 2,
+        "3": 2
+      },
+      "weight_g": 1936.0,
+      "billable_g": 1936.0
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 0,
+      "box": "medium",
+      "shipment": 0,
+      "contents": {
+        "0": 2,
+        "4": 1
+      },
+      "weight_g": 1245.0,
+      "billable_g": 3100.0
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 1,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "0": 1
+      },
+      "weight_g": 532.0,
+      "billable_g": 1400.0
+    }
+  ],
+  "shipments": [
+    {
+      "platform": 0,
+      "depot": 1,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    }
+  ]
+}

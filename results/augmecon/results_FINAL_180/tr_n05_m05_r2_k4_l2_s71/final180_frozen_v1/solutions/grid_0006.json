@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "point_id": "grid_0006",
+    "kind": "grid",
+    "primary": "cost",
+    "epsilon_carbon": 0.6894146050000001,
+    "epsilon_time": 2.0,
+    "status": "OPTIMAL",
+    "status_code": 2,
+    "solutions": 1,
+    "runtime_s": 0.09399986267089844,
+    "mip_gap": 4.341278173146669e-09,
+    "best_bound": 9809.999957412061,
+    "cost": 9810.0,
+    "carbon": 0.6894146050000001,
+    "time": 2.0,
+    "packaging_carbon": 0.28,
+    "transport_carbon": 0.409414605,
+    "variables": 2408,
+    "constraints": 5632,
+    "solution_file": ""
+  },
+  "purchase": [
+    {
+      "item": 0,
+      "platform": 0,
+      "depot": 0,
+      "qty": 5
+    },
+    {
+      "item": 1,
+      "platform": 0,
+      "depot": 0,
+      "qty": 1
+    },
+    {
+      "item": 2,
+      "platform": 4,
+      "depot": 1,
+      "qty": 1
+    },
+    {
+      "item": 3,
+      "platform": 1,
+      "depot": 0,
+      "qty": 2
+    },
+    {
+      "item": 4,
+      "platform": 0,
+      "depot": 0,
+      "qty": 2
+    }
+  ],
+  "parcels": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "0": 5,
+        "1": 1,
+        "4": 2
+      },
+      "weight_g": 2293.0,
+      "billable_g": 2293.0
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "parcel": 0,
+      "box": "medium",
+      "shipment": 0,
+      "contents": {
+        "3": 2
+      },
+      "weight_g": 6480.0,
+      "billable_g": 6480.0
+    },
+    {
+      "platform": 4,
+      "depot": 1,
+      "parcel": 0,
+      "box": "small",
+      "shipment": 0,
+      "contents": {
+        "2": 1
+      },
+      "weight_g": 266.0,
+      "billable_g": 1400.0
+    }
+  ],
+  "shipments": [
+    {
+      "platform": 0,
+      "depot": 0,
+      "shipment": 0,
+      "service": "standard"
+    },
+    {
+      "platform": 1,
+      "depot": 0,
+      "shipment": 0,
+      "service": "express"
+    },
+    {
+      "platform": 4,
+      "depot": 1,
+      "shipment": 0,
+      "service": "standard"
+    }
+  ]
+}

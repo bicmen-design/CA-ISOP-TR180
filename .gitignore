@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# logs of the audit are kept
+*.tmp
+results_demo/
+final/

@@ -1,0 +1,16 @@
+{
+  "experiment_id": "TR-CAL-FIXED-180-AUGMECON-WINDOWS-FINAL-v1",
+  "last_updated_utc": "2026-10-30T14:26:11+00:00",
+  "problems": 180,
+  "by_status": {
+    "GRID_CERTIFIED": 56,
+    "GRID_PARTIAL": 16,
+    "BLOCKED_ANCHOR": 108
+  },
+  "anchor_certified_problems": 72,
+  "grid_certified_problems": 56,
+  "grid_optimal_points": 368,
+  "grid_time_limit_points": 23,
+  "blocked_due_to_payoff": 108,
+  "notes": "Never count an unattempted grid as an OPTIMAL or INFEASIBLE result."
+}

@@ -1,0 +1,78 @@
+{
+  "pilot_id": "AUGMECON-APPROX-PAYOFF-12-v1",
+  "instance": "tr_n10_m10_r2_k4_l2_s71",
+  "case": {
+    "instance": "tr_n10_m10_r2_k4_l2_s71",
+    "size": "10",
+    "platforms": "10",
+    "depots_per_platform": "2",
+    "seed": "71",
+    "stratum": "high",
+    "carbon_primary_status": "TIME_LIMIT",
+    "carbon_primary_gap": "0.290388986897142",
+    "carbon_primary_runtime_s": "240.0",
+    "carbon_anchor_status": "TIME_LIMIT",
+    "carbon_incumbent_kg": "0.96512715",
+    "carbon_primary_best_bound_kg": "0.684864854684574",
+    "original_grid_available": "False"
+  },
+  "grid": [
+    {
+      "point_id": "grid_0001",
+      "epsilon_carbon": 0.96512715,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0002",
+      "epsilon_carbon": 1.55532338,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0003",
+      "epsilon_carbon": 2.14551961,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0004",
+      "epsilon_carbon": 0.96512715,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0005",
+      "epsilon_carbon": 1.55532338,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0006",
+      "epsilon_carbon": 2.14551961,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0007",
+      "epsilon_carbon": 0.96512715,
+      "epsilon_time": 3.0
+    },
+    {
+      "point_id": "grid_0008",
+      "epsilon_carbon": 1.55532338,
+      "epsilon_time": 3.0
+    },
+    {
+      "point_id": "grid_0009",
+      "epsilon_carbon": 2.14551961,
+      "epsilon_time": 3.0
+    }
+  ],
+  "grid_time_limits": [
+    45.0,
+    405.0
+  ],
+  "threads": 4,
+  "mip_gap": 0.001,
+  "rho": 0.0001,
+  "model_sha256": "5c0429b16dcbf32b81ad3fbfd9b04e6b072d1ff625448860c982fae2c372ee72",
+  "pilot_script_sha256": "d7360864fd9897a9db3ee93615534d1297a5d82d77b0f35000dbf159aafd80e0",
+  "helper_sha256": "33a168be4047d9c2b222ab0ef9626081449354ec08fd423d441b34fb7a1f7d7a",
+  "input_sha256": "df9338e334d7cb815ec2294ba7009404f702f01cc3184d764488e402e3ddef74",
+  "settings_digest": "4aae1f41fe2c307fcdd4d83663d874d1a5d8da0553c02f5183b70394d1e6d88f"
+}

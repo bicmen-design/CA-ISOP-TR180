@@ -1,0 +1,60 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Nov  4 17:38:28 2026
+
+Set parameter LogFile to value "C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\results_APPROX_PILOT_12\tr_n50_m10_r2_k12_l6_s71\logs\grid_0003.log"
+Set parameter TimeLimit to value 5.9742200000002049e+02
+Set parameter MIPGap to value 0.001
+Set parameter Threads to value 4
+Set parameter Seed to value 71
+Set parameter NumericFocus to value 0
+Read MIP start from file C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\approx_reference\tr_n50_m10_r2_k12_l6_s71\solutions\anchor_time_warmstart.mst
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 10.0 (10240.2))
+
+CPU model: Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz, instruction set [SSE2|AVX]
+Thread count: 6 physical cores, 12 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  5.9742200000002049e+02
+MIPGap  0.001
+LogToConsole  0
+Seed  71
+Threads  4
+
+Optimize a model with 87742 rows, 44033 columns and 281216 nonzeros
+Model fingerprint: 0xec6b1f26
+Variable types: 5053 continuous, 38980 integer (25980 binary)
+Coefficient statistics:
+  Matrix range     [3e-06, 1e+12]
+  Objective range  [2e-05, 3e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+12]
+Warning: Model contains large matrix coefficient range
+Warning: Model contains large rhs
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+
+User MIP start produced solution with objective 247693 (0.05s)
+Loaded user MIP start with objective 247693
+
+Presolve removed 82832 rows and 38043 columns
+Presolve time: 0.23s
+Presolved: 4910 rows, 5990 columns, 28141 nonzeros
+Variable types: 649 continuous, 5341 integer (3533 binary)
+Performing another presolve...
+Presolve removed 20 rows and 14 columns
+Presolve time: 0.09s
+
+Root relaxation: interrupted, 73 iterations, 0.02 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0      247693.000 247480.000  0.09%     -    0s
+
+Explored 1 nodes (73 simplex iterations) in 0.42 seconds (0.35 work units)
+Thread count was 4 (of 12 available processors)
+
+Solution count 1: 247693 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 2.476929999599e+05, best bound 2.474799997763e+05, gap 0.0860%

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or the TR-180 instances, please cite the paper below."
+title: "CA-ISOP / TR-180: code, instances and results"
+authors:
+  - family-names: "İçmen Erdem"
+    given-names: "Banu"
+    affiliation: "Eskişehir Technical University"
+license: MIT
+version: "1.0"
+preferred-citation:
+  type: article
+  title: "Carbon-aware multi-platform internet shopping with depot sourcing and parcel consolidation: an exact benchmark and a memetic NSGA-II with an exact packing decoder"
+  authors:
+    - family-names: "İçmen Erdem"
+      given-names: "Banu"
+  journal: "Soft Computing (submitted)"
+  year: 2026

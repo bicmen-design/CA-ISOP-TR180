@@ -1,0 +1,5 @@
+config,parameter,value,problems,hv_share,eps,lb_gap_pct,mean_rank,runtime_s,better,worse,effect_r,p_vs_default,p_holm
+full,proposed,full algorithm,180,0.994501,0.016526,0.192757,1.511111,103.021222,0,0,,,
+plain,baseline,plain NSGA-II,180,0.990038,0.023546,1.360134,3.05,37.82613,3,138,-0.986015,0.0,0.0
+moeadE,baseline,"MOEA/D, equal evals",180,0.990571,0.024144,1.048486,3.305556,36.481241,11,136,-0.901452,0.0,0.0
+moeadT,baseline,"MOEA/D, equal time",180,0.994442,0.018097,0.725055,2.133333,116.37437,78,69,0.19783,0.037458,0.037458

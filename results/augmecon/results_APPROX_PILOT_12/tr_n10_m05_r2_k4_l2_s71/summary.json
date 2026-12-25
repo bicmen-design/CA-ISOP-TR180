@@ -1,0 +1,21 @@
+{
+  "instance": "tr_n10_m05_r2_k4_l2_s71",
+  "size": "10",
+  "platforms": "5",
+  "depots_per_platform": "2",
+  "stratum": "intermediate",
+  "original_carbon_stage1_gap": "0.014745894669507079",
+  "original_anchor_solver_s": 243.279,
+  "grid_target": 9,
+  "grid_recorded": 9,
+  "grid_optimal": 6,
+  "grid_time_limit": 3,
+  "grid_infeasible": 0,
+  "grid_inf_or_unbd": 0,
+  "grid_other": 0,
+  "grid_feasible": 8,
+  "sampled_nondominated": 4,
+  "grid_wall_s": 181.314,
+  "grid_budget_s": 405.0,
+  "status": "COMPLETE"
+}

@@ -1,0 +1,34 @@
+{
+  "warning": "EXPLORED EPSILON RANGE BASED ON FEASIBLE INCUMBENTS; NOT CERTIFIED IDEAL/NADIR",
+  "design": {
+    "carbon_levels": [
+      0.530908,
+      0.7725270625,
+      1.0141461250000001
+    ],
+    "time_levels": [
+      1.0
+    ],
+    "carbon_range": 0.4832381250000001,
+    "time_range": 0.0,
+    "grid": [
+      {
+        "point_id": "grid_0001",
+        "epsilon_carbon": 0.530908,
+        "epsilon_time": 1.0
+      },
+      {
+        "point_id": "grid_0002",
+        "epsilon_carbon": 0.7725270625,
+        "epsilon_time": 1.0
+      },
+      {
+        "point_id": "grid_0003",
+        "epsilon_carbon": 1.0141461250000001,
+        "epsilon_time": 1.0
+      }
+    ],
+    "source": "FEASIBLE_INCUMBENT_APPROX_PAYOFF_NOT_CERTIFIED"
+  },
+  "initial_gap": "0.0"
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+  "gurobi": [
+    12,
+    0,
+    3
+  ],
+  "os": "Windows-10-10.0.10240-SP0",
+  "cpu": "Intel64 Family 6 Model 62 Stepping 4, GenuineIntel",
+  "logical_cpus": 12,
+  "threads": 4,
+  "mip_gap": 0.001,
+  "rho": 0.0001,
+  "run_mode": "approximate payoff; no complete-front optimality claims"
+}

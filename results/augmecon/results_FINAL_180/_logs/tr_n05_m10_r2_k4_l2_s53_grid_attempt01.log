@@ -1,0 +1,209 @@
+
+=== START 2026-10-28T20:25:19+00:00 ===
+COMMAND C:\Shopping_Optimization\AUGMECON_Turkiye_Benchmark\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\.venv_windows\Scripts\python.exe -u C:\Shopping_Optimization\AUGMECON_Turkiye_Benchmark\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\augmecon_runner.py C:\Shopping_Optimization\AUGMECON_Turkiye_Benchmark\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\problem_sets_fixed_180\tr_n05_m10_r2_k4_l2_s53 --output-root C:\Shopping_Optimization\AUGMECON_Turkiye_Benchmark\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\results_FINAL_180 --run-name final180_frozen_v1 --carbon-levels 3 --time-levels 3 --mip-gap 0.001 --threads 4 --seed 53 --seconds 20 --instance-seconds 180.0 --log
+Set parameter Username
+Set parameter LicenseID to value 2811926
+Academic license - for non-commercial use only - expires 2027-04-22
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 20
+Set parameter MIPGap to value 0.001
+Set parameter Threads to value 4
+Set parameter Seed to value 53
+Set parameter NumericFocus to value 0
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz, instruction set [SSE2|AVX]
+Thread count: 6 physical cores, 12 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  20
+MIPGap  0.001
+Seed  53
+Threads  4
+
+Optimize a model with 11257 rows, 4813 columns and 30255 nonzeros
+Model fingerprint: 0xcf3e0bc4
+Variable types: 733 continuous, 4080 integer (3580 binary)
+Coefficient statistics:
+  Matrix range     [3e-06, 1e+12]
+  Objective range  [7e-04, 1e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-01, 1e+12]
+Warning: Model contains large matrix coefficient range
+Warning: Model contains large rhs
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+Presolve removed 11124 rows and 4733 columns
+Presolve time: 0.05s
+Presolved: 133 rows, 80 columns, 435 nonzeros
+Variable types: 2 continuous, 78 integer (57 binary)
+Found heuristic solution: objective 17873.000000
+
+Root relaxation: interrupted, 44 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0      17873.0000 17862.6685  0.06%     -    0s
+
+Explored 1 nodes (44 simplex iterations) in 0.06 seconds (0.04 work units)
+Thread count was 4 (of 12 available processors)
+
+Solution count 1: 17873 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.787300000000e+04, best bound 1.786266849716e+04, gap 0.0578%
+tr_n05_m10_r2_k4_l2_s53 grid_0001 OPTIMAL 17873.0 0.18519600500000002 1.0
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 20
+Set parameter MIPGap to value 0.001
+Set parameter Threads to value 4
+Set parameter Seed to value 53
+Set parameter NumericFocus to value 0
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz, instruction set [SSE2|AVX]
+Thread count: 6 physical cores, 12 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  20
+MIPGap  0.001
+Seed  53
+Threads  4
+
+Optimize a model with 11257 rows, 4813 columns and 30255 nonzeros
+Model fingerprint: 0xaa8ddbaa
+Variable types: 733 continuous, 4080 integer (3580 binary)
+Coefficient statistics:
+  Matrix range     [3e-06, 1e+12]
+  Objective range  [7e-04, 1e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [3e-01, 1e+12]
+Warning: Model contains large matrix coefficient range
+Warning: Model contains large rhs
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+Presolve removed 10786 rows and 4511 columns
+Presolve time: 0.08s
+Presolved: 471 rows, 302 columns, 1693 nonzeros
+Variable types: 49 continuous, 253 integer (202 binary)
+
+Root relaxation: objective 1.781243e+04, 111 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 17812.4320    0   24          - 17812.4320      -     -    0s
+H    0     0                    17841.999998 17812.4320  0.17%     -    0s
+     0     0          -    0      17842.0000 17836.2546  0.03%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 4
+  Implied bound: 2
+  Clique: 2
+  MIR: 3
+  StrongCG: 2
+  Flow cover: 3
+  GUB cover: 1
+  RLT: 4
+  Relax-and-lift: 3
+
+Explored 1 nodes (215 simplex iterations) in 0.12 seconds (0.06 work units)
+Thread count was 4 (of 12 available processors)
+
+Solution count 1: 17842 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.784199999818e+04, best bound 1.783625458758e+04, gap 0.0322%
+tr_n05_m10_r2_k4_l2_s53 grid_0002 OPTIMAL 17842.0 0.257783505 1.0
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 20
+Set parameter MIPGap to value 0.001
+Set parameter Threads to value 4
+Set parameter Seed to value 53
+Set parameter NumericFocus to value 0
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz, instruction set [SSE2|AVX]
+Thread count: 6 physical cores, 12 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  20
+MIPGap  0.001
+Seed  53
+Threads  4
+
+Optimize a model with 11257 rows, 4813 columns and 30255 nonzeros
+Model fingerprint: 0xf8b4c1b1
+Variable types: 733 continuous, 4080 integer (3580 binary)
+Coefficient statistics:
+  Matrix range     [3e-06, 1e+12]
+  Objective range  [7e-04, 1e+05]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [3e-01, 1e+12]
+Warning: Model contains large matrix coefficient range
+Warning: Model contains large rhs
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+Presolve removed 10407 rows and 4271 columns
+Presolve time: 0.11s
+Presolved: 850 rows, 542 columns, 3104 nonzeros
+Variable types: 81 continuous, 461 integer (372 binary)
+
+Root relaxation: objective 1.781243e+04, 256 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 17812.4320    0   44          - 17812.4320      -     -    0s
+H    0     0                    17856.899998 17828.0000  0.16%     -    0s
+     0     0 17828.0000    0   11 17856.9000 17828.0000  0.16%     -    0s
+H    0     0                    17834.999952 17829.0000  0.03%     -    0s
+
+Cutting planes:
+  Gomory: 5
+  Cover: 3
+  Clique: 3
+  MIR: 2
+  StrongCG: 1
+  Flow cover: 4
+  Zero half: 1
+  RLT: 1
+
+Explored 1 nodes (343 simplex iterations) in 0.15 seconds (0.09 work units)
+Thread count was 4 (of 12 available processors)
+
+Solution count 2: 17835 17856.9 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.783499995189e+04, best bound 1.782899996061e+04, gap 0.0336%
+tr_n05_m10_r2_k4_l2_s53 grid_0003 OPTIMAL 17835.0 0.26337250500000003 1.0
+{
+  "instance": "tr_n05_m10_r2_k4_l2_s53",
+  "grid_points": 3,
+  "completed_grid_points": 3,
+  "grid_optimal": 3,
+  "grid_time_limit": 0,
+  "grid_infeasible": 0,
+  "grid_other": 0,
+  "certified_complete": true,
+  "pareto_points": 4,
+  "bounds": {
+    "cost": [
+      17829.0,
+      17873.0
+    ],
+    "carbon": [
+      0.18519600500000002,
+      0.335856505
+    ],
+    "time": [
+      1.0,
+      1.0
+    ]
+  },
+  "output": "C:\\Shopping_Optimization\\AUGMECON_Turkiye_Benchmark\\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\\results_FINAL_180\\tr_n05_m10_r2_k4_l2_s53\\final180_frozen_v1"
+}
+
+=== END 2026-10-28T20:25:21+00:00 rc=0 phase_wall_s=1.83 ===

@@ -1,0 +1,241 @@
+config,parameter,value,problem,seeds,hv_share,eps,lb_gap_pct,runtime_s
+default,-,-,tr_n20_m03_r1_k6_l3_s11,5,0.999064,0.009951,,21.04
+pop50,population,50,tr_n20_m03_r1_k6_l3_s11,5,0.998618,0.012609,,10.1
+pop150,population,150,tr_n20_m03_r1_k6_l3_s11,5,0.999034,0.01175,,32.16
+pop200,population,200,tr_n20_m03_r1_k6_l3_s11,5,0.999355,0.009872,,44.0
+gen100,generations,100,tr_n20_m03_r1_k6_l3_s11,5,0.998826,0.010714,,16.2
+gen200,generations,200,tr_n20_m03_r1_k6_l3_s11,5,0.99921,0.008308,,23.66
+gen300,generations,300,tr_n20_m03_r1_k6_l3_s11,5,0.999319,0.008167,,33.34
+pc0.7,crossover prob.,0.7,tr_n20_m03_r1_k6_l3_s11,5,0.999021,0.011346,,17.88
+pc0.8,crossover prob.,0.8,tr_n20_m03_r1_k6_l3_s11,5,0.99896,0.011837,,20.78
+pc1.0,crossover prob.,1.0,tr_n20_m03_r1_k6_l3_s11,5,0.999007,0.00983,,19.02
+pm0.2,mutation share,0.2,tr_n20_m03_r1_k6_l3_s11,5,0.999174,0.01012,,20.84
+pm0.5,mutation share,0.5,tr_n20_m03_r1_k6_l3_s11,5,0.999002,0.010923,,18.92
+prr0.1,ruin&recreate share,0.1,tr_n20_m03_r1_k6_l3_s11,5,0.99881,0.010744,,18.54
+prr0.4,ruin&recreate share,0.4,tr_n20_m03_r1_k6_l3_s11,5,0.999201,0.011422,,20.16
+ils1000,final ILS iterations,1000,tr_n20_m03_r1_k6_l3_s11,5,0.999064,0.009951,,18.22
+ils5000,final ILS iterations,5000,tr_n20_m03_r1_k6_l3_s11,5,0.999064,0.009951,,20.54
+epsg2,eps-LNS per generation,2,tr_n20_m03_r1_k6_l3_s11,5,0.999057,0.009657,,20.7
+epsg8,eps-LNS per generation,8,tr_n20_m03_r1_k6_l3_s11,5,0.999074,0.009657,,18.3
+epsf75,eps-LNS at the end,75,tr_n20_m03_r1_k6_l3_s11,5,0.99905,0.009951,,20.4
+epsf300,eps-LNS at the end,300,tr_n20_m03_r1_k6_l3_s11,5,0.999048,0.009951,,18.98
+default,-,-,tr_n20_m05_r2_k6_l3_s23,5,0.998335,0.021532,,17.08
+pop50,population,50,tr_n20_m05_r2_k6_l3_s23,5,0.99821,0.013957,,8.72
+pop150,population,150,tr_n20_m05_r2_k6_l3_s23,5,0.997841,0.023404,,27.12
+pop200,population,200,tr_n20_m05_r2_k6_l3_s23,5,0.999048,0.019214,,36.58
+gen100,generations,100,tr_n20_m05_r2_k6_l3_s23,5,0.996981,0.024853,,12.88
+gen200,generations,200,tr_n20_m05_r2_k6_l3_s23,5,0.998721,0.018045,,19.46
+gen300,generations,300,tr_n20_m05_r2_k6_l3_s23,5,0.999262,0.011707,,29.24
+pc0.7,crossover prob.,0.7,tr_n20_m05_r2_k6_l3_s23,5,0.998295,0.016643,,14.56
+pc0.8,crossover prob.,0.8,tr_n20_m05_r2_k6_l3_s23,5,0.998569,0.014821,,16.5
+pc1.0,crossover prob.,1.0,tr_n20_m05_r2_k6_l3_s23,5,0.998431,0.015083,,15.9
+pm0.2,mutation share,0.2,tr_n20_m05_r2_k6_l3_s23,5,0.997857,0.019537,,16.18
+pm0.5,mutation share,0.5,tr_n20_m05_r2_k6_l3_s23,5,0.998844,0.018444,,17.3
+prr0.1,ruin&recreate share,0.1,tr_n20_m05_r2_k6_l3_s23,5,0.99785,0.0189,,15.5
+prr0.4,ruin&recreate share,0.4,tr_n20_m05_r2_k6_l3_s23,5,0.998994,0.017558,,15.68
+ils1000,final ILS iterations,1000,tr_n20_m05_r2_k6_l3_s23,5,0.998335,0.021532,,15.4
+ils5000,final ILS iterations,5000,tr_n20_m05_r2_k6_l3_s23,5,0.998335,0.021532,,16.24
+epsg2,eps-LNS per generation,2,tr_n20_m05_r2_k6_l3_s23,5,0.998336,0.021532,,16.62
+epsg8,eps-LNS per generation,8,tr_n20_m05_r2_k6_l3_s23,5,0.998337,0.021532,,17.12
+epsf75,eps-LNS at the end,75,tr_n20_m05_r2_k6_l3_s23,5,0.998335,0.021532,,16.64
+epsf300,eps-LNS at the end,300,tr_n20_m05_r2_k6_l3_s23,5,0.998338,0.021532,,15.56
+default,-,-,tr_n20_m10_r1_k6_l3_s37,5,0.991674,0.023484,,21.44
+pop50,population,50,tr_n20_m10_r1_k6_l3_s37,5,0.990603,0.02512,,11.02
+pop150,population,150,tr_n20_m10_r1_k6_l3_s37,5,0.993704,0.025281,,34.34
+pop200,population,200,tr_n20_m10_r1_k6_l3_s37,5,0.993363,0.022829,,46.26
+gen100,generations,100,tr_n20_m10_r1_k6_l3_s37,5,0.991895,0.024795,,16.0
+gen200,generations,200,tr_n20_m10_r1_k6_l3_s37,5,0.994582,0.022054,,24.12
+gen300,generations,300,tr_n20_m10_r1_k6_l3_s37,5,0.995786,0.020982,,37.92
+pc0.7,crossover prob.,0.7,tr_n20_m10_r1_k6_l3_s37,5,0.994986,0.017846,,18.04
+pc0.8,crossover prob.,0.8,tr_n20_m10_r1_k6_l3_s37,5,0.992426,0.023122,,21.8
+pc1.0,crossover prob.,1.0,tr_n20_m10_r1_k6_l3_s37,5,0.991611,0.023912,,19.62
+pm0.2,mutation share,0.2,tr_n20_m10_r1_k6_l3_s37,5,0.992282,0.023203,,21.18
+pm0.5,mutation share,0.5,tr_n20_m10_r1_k6_l3_s37,5,0.994076,0.020261,,21.94
+prr0.1,ruin&recreate share,0.1,tr_n20_m10_r1_k6_l3_s37,5,0.989756,0.028391,,19.68
+prr0.4,ruin&recreate share,0.4,tr_n20_m10_r1_k6_l3_s37,5,0.993961,0.019998,,19.7
+ils1000,final ILS iterations,1000,tr_n20_m10_r1_k6_l3_s37,5,0.991732,0.023867,,19.44
+ils5000,final ILS iterations,5000,tr_n20_m10_r1_k6_l3_s37,5,0.99373,0.022607,,20.36
+epsg2,eps-LNS per generation,2,tr_n20_m10_r1_k6_l3_s37,5,0.991577,0.025432,,20.92
+epsg8,eps-LNS per generation,8,tr_n20_m10_r1_k6_l3_s37,5,0.991653,0.024316,,21.66
+epsf75,eps-LNS at the end,75,tr_n20_m10_r1_k6_l3_s37,5,0.991643,0.025471,,20.62
+epsf300,eps-LNS at the end,300,tr_n20_m10_r1_k6_l3_s37,5,0.991728,0.023484,,19.26
+default,-,-,tr_n30_m03_r2_k8_l4_s53,5,0.994168,0.021729,,24.16
+pop50,population,50,tr_n30_m03_r2_k8_l4_s53,5,0.99164,0.030264,,12.5
+pop150,population,150,tr_n30_m03_r2_k8_l4_s53,5,0.995662,0.016708,,36.08
+pop200,population,200,tr_n30_m03_r2_k8_l4_s53,5,0.996142,0.013988,,48.78
+gen100,generations,100,tr_n30_m03_r2_k8_l4_s53,5,0.991871,0.025649,,18.06
+gen200,generations,200,tr_n30_m03_r2_k8_l4_s53,5,0.994889,0.019289,,26.92
+gen300,generations,300,tr_n30_m03_r2_k8_l4_s53,5,0.995892,0.016863,,41.32
+pc0.7,crossover prob.,0.7,tr_n30_m03_r2_k8_l4_s53,5,0.995494,0.01902,,20.08
+pc0.8,crossover prob.,0.8,tr_n30_m03_r2_k8_l4_s53,5,0.99465,0.022371,,23.36
+pc1.0,crossover prob.,1.0,tr_n30_m03_r2_k8_l4_s53,5,0.993856,0.019366,,21.72
+pm0.2,mutation share,0.2,tr_n30_m03_r2_k8_l4_s53,5,0.994326,0.016862,,22.84
+pm0.5,mutation share,0.5,tr_n30_m03_r2_k8_l4_s53,5,0.995887,0.01456,,22.1
+prr0.1,ruin&recreate share,0.1,tr_n30_m03_r2_k8_l4_s53,5,0.994126,0.028115,,21.34
+prr0.4,ruin&recreate share,0.4,tr_n30_m03_r2_k8_l4_s53,5,0.995332,0.01788,,22.84
+ils1000,final ILS iterations,1000,tr_n30_m03_r2_k8_l4_s53,5,0.993459,0.021328,,22.02
+ils5000,final ILS iterations,5000,tr_n30_m03_r2_k8_l4_s53,5,0.994301,0.021896,,22.88
+epsg2,eps-LNS per generation,2,tr_n30_m03_r2_k8_l4_s53,5,0.994118,0.022253,,22.48
+epsg8,eps-LNS per generation,8,tr_n30_m03_r2_k8_l4_s53,5,0.994105,0.022264,,24.34
+epsf75,eps-LNS at the end,75,tr_n30_m03_r2_k8_l4_s53,5,0.994198,0.020952,,22.84
+epsf300,eps-LNS at the end,300,tr_n30_m03_r2_k8_l4_s53,5,0.994221,0.021409,,22.04
+default,-,-,tr_n30_m05_r1_k8_l4_s71,5,0.999577,0.009097,,26.9
+pop50,population,50,tr_n30_m05_r1_k8_l4_s71,5,0.99852,0.019981,,15.66
+pop150,population,150,tr_n30_m05_r1_k8_l4_s71,5,0.999823,0.005148,,37.88
+pop200,population,200,tr_n30_m05_r1_k8_l4_s71,5,0.999838,0.003482,,49.76
+gen100,generations,100,tr_n30_m05_r1_k8_l4_s71,5,0.999173,0.011558,,21.28
+gen200,generations,200,tr_n30_m05_r1_k8_l4_s71,5,0.999756,0.00918,,28.84
+gen300,generations,300,tr_n30_m05_r1_k8_l4_s71,5,0.999917,0.0049,,41.54
+pc0.7,crossover prob.,0.7,tr_n30_m05_r1_k8_l4_s71,5,0.999483,0.011912,,23.0
+pc0.8,crossover prob.,0.8,tr_n30_m05_r1_k8_l4_s71,5,0.999686,0.006759,,25.7
+pc1.0,crossover prob.,1.0,tr_n30_m05_r1_k8_l4_s71,5,0.999538,0.006297,,23.68
+pm0.2,mutation share,0.2,tr_n30_m05_r1_k8_l4_s71,5,0.998841,0.010204,,25.48
+pm0.5,mutation share,0.5,tr_n30_m05_r1_k8_l4_s71,5,0.999357,0.010774,,24.74
+prr0.1,ruin&recreate share,0.1,tr_n30_m05_r1_k8_l4_s71,5,0.997843,0.014969,,23.82
+prr0.4,ruin&recreate share,0.4,tr_n30_m05_r1_k8_l4_s71,5,0.999795,0.008438,,26.14
+ils1000,final ILS iterations,1000,tr_n30_m05_r1_k8_l4_s71,5,0.999585,0.009097,,22.16
+ils5000,final ILS iterations,5000,tr_n30_m05_r1_k8_l4_s71,5,0.999577,0.009097,,27.3
+epsg2,eps-LNS per generation,2,tr_n30_m05_r1_k8_l4_s71,5,0.999573,0.00853,,25.62
+epsg8,eps-LNS per generation,8,tr_n30_m05_r1_k8_l4_s71,5,0.999569,0.008522,,24.9
+epsf75,eps-LNS at the end,75,tr_n30_m05_r1_k8_l4_s71,5,0.999574,0.008569,,26.26
+epsf300,eps-LNS at the end,300,tr_n30_m05_r1_k8_l4_s71,5,0.999572,0.008701,,23.84
+default,-,-,tr_n30_m10_r2_k8_l4_s11,5,0.9913,0.017007,,57.88
+pop50,population,50,tr_n30_m10_r2_k8_l4_s11,5,0.987037,0.02591,,37.7
+pop150,population,150,tr_n30_m10_r2_k8_l4_s11,5,0.993295,0.013478,,72.76
+pop200,population,200,tr_n30_m10_r2_k8_l4_s11,5,0.99545,0.012785,,86.1
+gen100,generations,100,tr_n30_m10_r2_k8_l4_s11,5,0.988584,0.021702,,46.54
+gen200,generations,200,tr_n30_m10_r2_k8_l4_s11,5,0.992927,0.015324,,61.88
+gen300,generations,300,tr_n30_m10_r2_k8_l4_s11,5,0.994952,0.014058,,87.22
+pc0.7,crossover prob.,0.7,tr_n30_m10_r2_k8_l4_s11,5,0.992911,0.015469,,50.4
+pc0.8,crossover prob.,0.8,tr_n30_m10_r2_k8_l4_s11,5,0.991332,0.018743,,55.98
+pc1.0,crossover prob.,1.0,tr_n30_m10_r2_k8_l4_s11,5,0.991346,0.016984,,54.12
+pm0.2,mutation share,0.2,tr_n30_m10_r2_k8_l4_s11,5,0.992608,0.01649,,56.86
+pm0.5,mutation share,0.5,tr_n30_m10_r2_k8_l4_s11,5,0.991906,0.016549,,51.4
+prr0.1,ruin&recreate share,0.1,tr_n30_m10_r2_k8_l4_s11,5,0.990957,0.019392,,54.64
+prr0.4,ruin&recreate share,0.4,tr_n30_m10_r2_k8_l4_s11,5,0.99218,0.015507,,51.48
+ils1000,final ILS iterations,1000,tr_n30_m10_r2_k8_l4_s11,5,0.991143,0.01735,,51.14
+ils5000,final ILS iterations,5000,tr_n30_m10_r2_k8_l4_s11,5,0.991127,0.017381,,55.58
+epsg2,eps-LNS per generation,2,tr_n30_m10_r2_k8_l4_s11,5,0.990894,0.017833,,51.96
+epsg8,eps-LNS per generation,8,tr_n30_m10_r2_k8_l4_s11,5,0.991121,0.016056,,59.7
+epsf75,eps-LNS at the end,75,tr_n30_m10_r2_k8_l4_s11,5,0.991166,0.016818,,55.3
+epsf300,eps-LNS at the end,300,tr_n30_m10_r2_k8_l4_s11,5,0.991181,0.017615,,53.02
+default,-,-,tr_n40_m03_r1_k10_l5_s23,5,0.99084,0.024764,0.232805,460.38
+pop50,population,50,tr_n40_m03_r1_k10_l5_s23,5,0.98678,0.025443,0.23387,341.18
+pop150,population,150,tr_n40_m03_r1_k10_l5_s23,5,0.99284,0.021364,0.250818,518.66
+pop200,population,200,tr_n40_m03_r1_k10_l5_s23,5,0.993539,0.019175,0.214453,500.56
+gen100,generations,100,tr_n40_m03_r1_k10_l5_s23,5,0.989841,0.025539,0.225681,414.26
+gen200,generations,200,tr_n40_m03_r1_k10_l5_s23,5,0.992464,0.021561,0.246999,428.54
+gen300,generations,300,tr_n40_m03_r1_k10_l5_s23,5,0.993727,0.017481,0.242841,569.74
+pc0.7,crossover prob.,0.7,tr_n40_m03_r1_k10_l5_s23,5,0.991639,0.022938,0.238809,371.88
+pc0.8,crossover prob.,0.8,tr_n40_m03_r1_k10_l5_s23,5,0.991805,0.022041,0.231117,457.36
+pc1.0,crossover prob.,1.0,tr_n40_m03_r1_k10_l5_s23,5,0.990382,0.023413,0.216426,385.66
+pm0.2,mutation share,0.2,tr_n40_m03_r1_k10_l5_s23,5,0.99093,0.021242,0.216426,448.94
+pm0.5,mutation share,0.5,tr_n40_m03_r1_k10_l5_s23,5,0.991945,0.021072,0.227866,395.36
+prr0.1,ruin&recreate share,0.1,tr_n40_m03_r1_k10_l5_s23,5,0.988166,0.026753,0.211487,394.1
+prr0.4,ruin&recreate share,0.4,tr_n40_m03_r1_k10_l5_s23,5,0.991565,0.022,0.214738,441.32
+ils1000,final ILS iterations,1000,tr_n40_m03_r1_k10_l5_s23,5,0.99086,0.02479,0.230832,285.04
+ils5000,final ILS iterations,5000,tr_n40_m03_r1_k10_l5_s23,5,0.990948,0.024764,0.211487,506.56
+epsg2,eps-LNS per generation,2,tr_n40_m03_r1_k10_l5_s23,5,0.990889,0.024775,0.232805,443.82
+epsg8,eps-LNS per generation,8,tr_n40_m03_r1_k10_l5_s23,5,0.990715,0.02479,0.232805,399.42
+epsf75,eps-LNS at the end,75,tr_n40_m03_r1_k10_l5_s23,5,0.990854,0.024764,0.232805,445.26
+epsf300,eps-LNS at the end,300,tr_n40_m03_r1_k10_l5_s23,5,0.990685,0.024194,0.232805,391.78
+default,-,-,tr_n40_m05_r2_k10_l5_s37,5,0.987222,0.016929,0.180702,69.92
+pop50,population,50,tr_n40_m05_r2_k10_l5_s37,5,0.984115,0.038247,0.134676,45.56
+pop150,population,150,tr_n40_m05_r2_k10_l5_s37,5,0.989908,0.017816,0.575462,86.74
+pop200,population,200,tr_n40_m05_r2_k10_l5_s37,5,0.990406,0.015996,0.510776,101.42
+gen100,generations,100,tr_n40_m05_r2_k10_l5_s37,5,0.984781,0.021609,0.348133,55.86
+gen200,generations,200,tr_n40_m05_r2_k10_l5_s37,5,0.989111,0.015402,0.237962,71.96
+gen300,generations,300,tr_n40_m05_r2_k10_l5_s37,5,0.991336,0.014965,0.079097,104.2
+pc0.7,crossover prob.,0.7,tr_n40_m05_r2_k10_l5_s37,5,0.990017,0.018461,0.046014,58.94
+pc0.8,crossover prob.,0.8,tr_n40_m05_r2_k10_l5_s37,5,0.988925,0.017883,0.201073,67.28
+pc1.0,crossover prob.,1.0,tr_n40_m05_r2_k10_l5_s37,5,0.98873,0.018716,0.118908,61.1
+pm0.2,mutation share,0.2,tr_n40_m05_r2_k10_l5_s37,5,0.986927,0.021567,0.082433,63.6
+pm0.5,mutation share,0.5,tr_n40_m05_r2_k10_l5_s37,5,0.988235,0.01784,0.423149,61.0
+prr0.1,ruin&recreate share,0.1,tr_n40_m05_r2_k10_l5_s37,5,0.987505,0.020269,0.534942,62.8
+prr0.4,ruin&recreate share,0.4,tr_n40_m05_r2_k10_l5_s37,5,0.989096,0.019464,0.187044,62.94
+ils1000,final ILS iterations,1000,tr_n40_m05_r2_k10_l5_s37,5,0.986886,0.018436,0.823234,60.12
+ils5000,final ILS iterations,5000,tr_n40_m05_r2_k10_l5_s37,5,0.987254,0.017984,0.071944,66.72
+epsg2,eps-LNS per generation,2,tr_n40_m05_r2_k10_l5_s37,5,0.986967,0.017658,0.180702,62.62
+epsg8,eps-LNS per generation,8,tr_n40_m05_r2_k10_l5_s37,5,0.987736,0.017947,0.180702,69.9
+epsf75,eps-LNS at the end,75,tr_n40_m05_r2_k10_l5_s37,5,0.98726,0.016495,0.180702,65.72
+epsf300,eps-LNS at the end,300,tr_n40_m05_r2_k10_l5_s37,5,0.987477,0.018083,0.180702,63.68
+default,-,-,tr_n40_m10_r1_k10_l5_s53,5,0.989854,0.032193,0.138054,79.62
+pop50,population,50,tr_n40_m10_r1_k10_l5_s53,5,0.987836,0.032976,0.151377,55.42
+pop150,population,150,tr_n40_m10_r1_k10_l5_s53,5,0.990164,0.029021,0.143959,96.08
+pop200,population,200,tr_n40_m10_r1_k10_l5_s53,5,0.988518,0.029719,0.132668,108.2
+gen100,generations,100,tr_n40_m10_r1_k10_l5_s53,5,0.986838,0.036045,0.133907,63.24
+gen200,generations,200,tr_n40_m10_r1_k10_l5_s53,5,0.990975,0.031019,0.134051,82.92
+gen300,generations,300,tr_n40_m10_r1_k10_l5_s53,5,0.992815,0.029396,0.131905,116.8
+pc0.7,crossover prob.,0.7,tr_n40_m10_r1_k10_l5_s53,5,0.990367,0.030484,0.136672,68.5
+pc0.8,crossover prob.,0.8,tr_n40_m10_r1_k10_l5_s53,5,0.990406,0.031991,0.130667,76.54
+pc1.0,crossover prob.,1.0,tr_n40_m10_r1_k10_l5_s53,5,0.990038,0.03327,0.132668,70.48
+pm0.2,mutation share,0.2,tr_n40_m10_r1_k10_l5_s53,5,0.984951,0.033542,0.130193,76.84
+pm0.5,mutation share,0.5,tr_n40_m10_r1_k10_l5_s53,5,0.988524,0.033868,0.132668,69.58
+prr0.1,ruin&recreate share,0.1,tr_n40_m10_r1_k10_l5_s53,5,0.989793,0.033914,0.132668,73.36
+prr0.4,ruin&recreate share,0.4,tr_n40_m10_r1_k10_l5_s53,5,0.986348,0.034613,0.132049,75.34
+ils1000,final ILS iterations,1000,tr_n40_m10_r1_k10_l5_s53,5,0.989704,0.030703,0.210533,65.18
+ils5000,final ILS iterations,5000,tr_n40_m10_r1_k10_l5_s53,5,0.98967,0.03293,0.132049,81.48
+epsg2,eps-LNS per generation,2,tr_n40_m10_r1_k10_l5_s53,5,0.984164,0.032611,0.138054,71.74
+epsg8,eps-LNS per generation,8,tr_n40_m10_r1_k10_l5_s53,5,0.990268,0.032255,0.138054,81.92
+epsf75,eps-LNS at the end,75,tr_n40_m10_r1_k10_l5_s53,5,0.989903,0.032193,0.138054,75.18
+epsf300,eps-LNS at the end,300,tr_n40_m10_r1_k10_l5_s53,5,0.989856,0.032193,0.138054,73.54
+default,-,-,tr_n50_m03_r2_k12_l6_s71,5,0.991939,0.021844,0.051854,217.28
+pop50,population,50,tr_n50_m03_r2_k12_l6_s71,5,0.989958,0.030055,0.008658,166.88
+pop150,population,150,tr_n50_m03_r2_k12_l6_s71,5,0.991979,0.022405,0.022173,249.78
+pop200,population,200,tr_n50_m03_r2_k12_l6_s71,5,0.992666,0.022108,0.011689,251.86
+gen100,generations,100,tr_n50_m03_r2_k12_l6_s71,5,0.989332,0.022647,0.01311,186.08
+gen200,generations,200,tr_n50_m03_r2_k12_l6_s71,5,0.992653,0.021217,0.033207,213.36
+gen300,generations,300,tr_n50_m03_r2_k12_l6_s71,5,0.995178,0.020856,0.025003,288.1
+pc0.7,crossover prob.,0.7,tr_n50_m03_r2_k12_l6_s71,5,0.993932,0.021058,0.013701,188.84
+pc0.8,crossover prob.,0.8,tr_n50_m03_r2_k12_l6_s71,5,0.994539,0.02083,0.018248,214.34
+pc1.0,crossover prob.,1.0,tr_n50_m03_r2_k12_l6_s71,5,0.991684,0.021856,0.007451,189.7
+pm0.2,mutation share,0.2,tr_n50_m03_r2_k12_l6_s71,5,0.992984,0.023538,0.018106,210.64
+pm0.5,mutation share,0.5,tr_n50_m03_r2_k12_l6_s71,5,0.992803,0.02239,0.019229,191.3
+prr0.1,ruin&recreate share,0.1,tr_n50_m03_r2_k12_l6_s71,5,0.99111,0.023261,0.036095,192.12
+prr0.4,ruin&recreate share,0.4,tr_n50_m03_r2_k12_l6_s71,5,0.991721,0.023519,0.017322,205.2
+ils1000,final ILS iterations,1000,tr_n50_m03_r2_k12_l6_s71,5,0.991097,0.021886,0.058227,154.7
+ils5000,final ILS iterations,5000,tr_n50_m03_r2_k12_l6_s71,5,0.991422,0.021906,0.01598,235.54
+epsg2,eps-LNS per generation,2,tr_n50_m03_r2_k12_l6_s71,5,0.991969,0.021929,0.051854,200.34
+epsg8,eps-LNS per generation,8,tr_n50_m03_r2_k12_l6_s71,5,0.991866,0.021863,0.051854,213.36
+epsf75,eps-LNS at the end,75,tr_n50_m03_r2_k12_l6_s71,5,0.991821,0.021738,0.051854,208.06
+epsf300,eps-LNS at the end,300,tr_n50_m03_r2_k12_l6_s71,5,0.991969,0.021738,0.051854,194.16
+default,-,-,tr_n50_m05_r1_k12_l6_s11,5,0.973215,0.048557,0.363456,103.56
+pop50,population,50,tr_n50_m05_r1_k12_l6_s11,5,0.968149,0.049714,0.34019,78.78
+pop150,population,150,tr_n50_m05_r1_k12_l6_s11,5,0.973278,0.046483,0.312517,120.1
+pop200,population,200,tr_n50_m05_r1_k12_l6_s11,5,0.973217,0.04345,0.368412,134.18
+gen100,generations,100,tr_n50_m05_r1_k12_l6_s11,5,0.969589,0.050761,0.419351,83.1
+gen200,generations,200,tr_n50_m05_r1_k12_l6_s11,5,0.974441,0.048955,0.356297,101.64
+gen300,generations,300,tr_n50_m05_r1_k12_l6_s11,5,0.977513,0.043251,0.35024,139.42
+pc0.7,crossover prob.,0.7,tr_n50_m05_r1_k12_l6_s11,5,0.967236,0.05241,0.359188,90.2
+pc0.8,crossover prob.,0.8,tr_n50_m05_r1_k12_l6_s11,5,0.968373,0.058671,0.286084,102.14
+pc1.0,crossover prob.,1.0,tr_n50_m05_r1_k12_l6_s11,5,0.964287,0.056455,0.309213,90.04
+pm0.2,mutation share,0.2,tr_n50_m05_r1_k12_l6_s11,5,0.966921,0.051673,0.347624,97.1
+pm0.5,mutation share,0.5,tr_n50_m05_r1_k12_l6_s11,5,0.963012,0.05374,0.302743,91.76
+prr0.1,ruin&recreate share,0.1,tr_n50_m05_r1_k12_l6_s11,5,0.963311,0.058038,0.293243,87.98
+prr0.4,ruin&recreate share,0.4,tr_n50_m05_r1_k12_l6_s11,5,0.97178,0.0514,0.323256,102.92
+ils1000,final ILS iterations,1000,tr_n50_m05_r1_k12_l6_s11,5,0.97318,0.048698,0.35616,73.36
+ils5000,final ILS iterations,5000,tr_n50_m05_r1_k12_l6_s11,5,0.971828,0.050566,0.304808,113.26
+epsg2,eps-LNS per generation,2,tr_n50_m05_r1_k12_l6_s11,5,0.972279,0.050474,0.363456,95.32
+epsg8,eps-LNS per generation,8,tr_n50_m05_r1_k12_l6_s11,5,0.972928,0.048317,0.363456,97.94
+epsf75,eps-LNS at the end,75,tr_n50_m05_r1_k12_l6_s11,5,0.975196,0.046377,0.363456,98.68
+epsf300,eps-LNS at the end,300,tr_n50_m05_r1_k12_l6_s11,5,0.973064,0.049395,0.363456,92.04
+default,-,-,tr_n50_m10_r2_k12_l6_s23,5,0.987167,0.024363,0.204217,202.68
+pop50,population,50,tr_n50_m10_r2_k12_l6_s23,5,0.980484,0.033615,0.18257,148.94
+pop150,population,150,tr_n50_m10_r2_k12_l6_s23,5,0.987717,0.024401,0.213998,223.36
+pop200,population,200,tr_n50_m10_r2_k12_l6_s23,5,0.991141,0.020973,0.115096,217.3
+gen100,generations,100,tr_n50_m10_r2_k12_l6_s23,5,0.985076,0.032493,0.134257,165.72
+gen200,generations,200,tr_n50_m10_r2_k12_l6_s23,5,0.989749,0.021737,0.20941,199.98
+gen300,generations,300,tr_n50_m10_r2_k12_l6_s23,5,0.992352,0.020395,0.229206,290.22
+pc0.7,crossover prob.,0.7,tr_n50_m10_r2_k12_l6_s23,5,0.985835,0.02571,0.274157,170.88
+pc0.8,crossover prob.,0.8,tr_n50_m10_r2_k12_l6_s23,5,0.98566,0.025992,0.234881,198.64
+pc1.0,crossover prob.,1.0,tr_n50_m10_r2_k12_l6_s23,5,0.985091,0.026904,0.206793,171.24
+pm0.2,mutation share,0.2,tr_n50_m10_r2_k12_l6_s23,5,0.985549,0.027241,0.142284,202.92
+pm0.5,mutation share,0.5,tr_n50_m10_r2_k12_l6_s23,5,0.985252,0.024606,0.251594,173.6
+prr0.1,ruin&recreate share,0.1,tr_n50_m10_r2_k12_l6_s23,5,0.986574,0.024649,0.214288,196.58
+prr0.4,ruin&recreate share,0.4,tr_n50_m10_r2_k12_l6_s23,5,0.986051,0.026961,0.238212,176.02
+ils1000,final ILS iterations,1000,tr_n50_m10_r2_k12_l6_s23,5,0.987109,0.023667,0.394525,173.26
+ils5000,final ILS iterations,5000,tr_n50_m10_r2_k12_l6_s23,5,0.987548,0.023919,0.180664,194.14
+epsg2,eps-LNS per generation,2,tr_n50_m10_r2_k12_l6_s23,5,0.987055,0.025023,0.204217,176.74
+epsg8,eps-LNS per generation,8,tr_n50_m10_r2_k12_l6_s23,5,0.987446,0.024115,0.204217,211.12
+epsf75,eps-LNS at the end,75,tr_n50_m10_r2_k12_l6_s23,5,0.987295,0.024682,0.204217,193.26
+epsf300,eps-LNS at the end,300,tr_n50_m10_r2_k12_l6_s23,5,0.987236,0.024397,0.204217,183.74

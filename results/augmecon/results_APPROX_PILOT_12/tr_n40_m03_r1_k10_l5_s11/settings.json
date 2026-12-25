@@ -1,0 +1,78 @@
+{
+  "pilot_id": "AUGMECON-APPROX-PAYOFF-12-v1",
+  "instance": "tr_n40_m03_r1_k10_l5_s11",
+  "case": {
+    "instance": "tr_n40_m03_r1_k10_l5_s11",
+    "size": "40",
+    "platforms": "3",
+    "depots_per_platform": "1",
+    "seed": "11",
+    "stratum": "low",
+    "carbon_primary_status": "OPTIMAL",
+    "carbon_primary_gap": "0.0004168193992394534",
+    "carbon_primary_runtime_s": "466.74900007247925",
+    "carbon_anchor_status": "OPTIMAL",
+    "carbon_incumbent_kg": "5.7459264999999995",
+    "carbon_primary_best_bound_kg": "5.743531486368195",
+    "original_grid_available": "False"
+  },
+  "grid": [
+    {
+      "point_id": "grid_0001",
+      "epsilon_carbon": 5.7459264999999995,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0002",
+      "epsilon_carbon": 7.7929826725,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0003",
+      "epsilon_carbon": 9.840038845,
+      "epsilon_time": 1.0
+    },
+    {
+      "point_id": "grid_0004",
+      "epsilon_carbon": 5.7459264999999995,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0005",
+      "epsilon_carbon": 7.7929826725,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0006",
+      "epsilon_carbon": 9.840038845,
+      "epsilon_time": 2.0
+    },
+    {
+      "point_id": "grid_0007",
+      "epsilon_carbon": 5.7459264999999995,
+      "epsilon_time": 3.0
+    },
+    {
+      "point_id": "grid_0008",
+      "epsilon_carbon": 7.7929826725,
+      "epsilon_time": 3.0
+    },
+    {
+      "point_id": "grid_0009",
+      "epsilon_carbon": 9.840038845,
+      "epsilon_time": 3.0
+    }
+  ],
+  "grid_time_limits": [
+    360.0,
+    3240.0
+  ],
+  "threads": 4,
+  "mip_gap": 0.001,
+  "rho": 0.0001,
+  "model_sha256": "5c0429b16dcbf32b81ad3fbfd9b04e6b072d1ff625448860c982fae2c372ee72",
+  "pilot_script_sha256": "d7360864fd9897a9db3ee93615534d1297a5d82d77b0f35000dbf159aafd80e0",
+  "helper_sha256": "33a168be4047d9c2b222ab0ef9626081449354ec08fd423d441b34fb7a1f7d7a",
+  "input_sha256": "5d0f42ee50d8ba6ac3b68364c6549d13c9683ede90960e237cce84c026fda0fb",
+  "settings_digest": "08c19a4347e462e8dc09ac133ee73351ad2a8ce4350510f3c4844d2b0e42bfec"
+}

@@ -1,0 +1,58 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Nov  4 15:50:06 2026
+
+Set parameter LogFile to value "C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\results_APPROX_PILOT_12\tr_n40_m10_r2_k10_l5_s53\logs\grid_0006.log"
+Set parameter TimeLimit to value 3.5818799999984913e+02
+Set parameter MIPGap to value 0.001
+Set parameter Threads to value 4
+Set parameter Seed to value 53
+Set parameter NumericFocus to value 0
+Read MIP start from file C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\approx_reference\tr_n40_m10_r2_k10_l5_s53\solutions\anchor_time_warmstart.mst
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 10.0 (10240.2))
+
+CPU model: Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz, instruction set [SSE2|AVX]
+Thread count: 6 physical cores, 12 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  3.5818799999984913e+02
+MIPGap  0.001
+LogToConsole  0
+Seed  53
+Threads  4
+
+Optimize a model with 62072 rows, 30873 columns and 197199 nonzeros
+Model fingerprint: 0xa20e553c
+Variable types: 3613 continuous, 27260 integer (18460 binary)
+Coefficient statistics:
+  Matrix range     [3e-06, 1e+12]
+  Objective range  [4e-05, 4e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+12]
+Warning: Model contains large matrix coefficient range
+Warning: Model contains large rhs
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+
+User MIP start produced solution with objective 143689 (0.05s)
+Loaded user MIP start with objective 143689
+
+Presolve removed 49435 rows and 20969 columns
+Presolve time: 0.59s
+Presolved: 12637 rows, 9904 columns, 51799 nonzeros
+Variable types: 1451 continuous, 8453 integer (6553 binary)
+
+Root relaxation: objective 1.408930e+05, 1767 iterations, 0.06 seconds (0.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 140893.000    0  432 143689.000 140893.000  1.95%     -    0s
+H    0     0                    140892.99999 140893.000  0.00%     -    1s
+
+Explored 1 nodes (2912 simplex iterations) in 1.03 seconds (0.81 work units)
+Thread count was 4 (of 12 available processors)
+
+Solution count 2: 140893 143689 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.408929999872e+05, best bound 1.408929998994e+05, gap 0.0000%

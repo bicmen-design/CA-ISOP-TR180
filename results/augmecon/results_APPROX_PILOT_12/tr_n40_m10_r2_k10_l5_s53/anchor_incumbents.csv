@@ -1,0 +1,4 @@
+﻿instance,primary,cost,carbon,actual_time,stored_time,status,certified,first_status,first_gap,first_bound,source_solution
+tr_n40_m10_r2_k10_l5_s53,cost,140669.0,5.215094550000001,3.0,3.0,OPTIMAL,True,OPTIMAL,0.0,140669.0,C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\approx_reference\tr_n40_m10_r2_k10_l5_s53\solutions\anchor_cost.json
+tr_n40_m10_r2_k10_l5_s53,carbon,149407.0,3.1539538699999996,3.0,3.0,TIME_LIMIT,False,TIME_LIMIT,0.2458320815385837,2.3786108250612283,C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\approx_reference\tr_n40_m10_r2_k10_l5_s53\solutions\anchor_carbon.json
+tr_n40_m10_r2_k10_l5_s53,time,143689.0,5.61243623,1.0,1.0,OPTIMAL,True,OPTIMAL,0.0,1.0,C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\approx_reference\tr_n40_m10_r2_k10_l5_s53\solutions\anchor_time.json

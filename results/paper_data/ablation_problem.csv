@@ -1,0 +1,133 @@
+config,parameter,value,problem,seeds,hv_share,eps,lb_gap_pct,runtime_s
+full,-,full algorithm,tr_n20_m03_r1_k6_l3_s11,5,0.999276,0.009146,,35.76
+no_exactpack,decoder,best-fit packing only,tr_n20_m03_r1_k6_l3_s11,5,0.999189,0.010578,,45.56
+no_core,initialisation,no core seeds,tr_n20_m03_r1_k6_l3_s11,5,0.999088,0.010684,,32.04
+no_twocore,initialisation,no two-core seeds,tr_n20_m03_r1_k6_l3_s11,5,0.999165,0.01067,,33.0
+no_memetic,intensification,no memetic descent,tr_n20_m03_r1_k6_l3_s11,5,0.999077,0.01175,,31.7
+no_groupmove,intensification,no group moves,tr_n20_m03_r1_k6_l3_s11,5,0.999276,0.009146,,35.84
+no_ils,intensification,no final ILS,tr_n20_m03_r1_k6_l3_s11,5,0.999276,0.009146,,26.34
+no_epslns,middle of front,no eps-LNS,tr_n20_m03_r1_k6_l3_s11,5,0.999275,0.009146,,34.64
+no_gap,middle of front,no gap descent,tr_n20_m03_r1_k6_l3_s11,5,0.999196,0.009146,,29.94
+plain,all,plain NSGA-II,tr_n20_m03_r1_k6_l3_s11,5,0.9989,0.011912,,24.76
+reduced,simplified,no core/memetic/groupmove,tr_n20_m03_r1_k6_l3_s11,5,0.998828,0.01175,,29.84
+full,-,full algorithm,tr_n20_m05_r2_k6_l3_s23,5,0.999258,0.011357,,28.92
+no_exactpack,decoder,best-fit packing only,tr_n20_m05_r2_k6_l3_s23,5,0.998812,0.009175,,31.62
+no_core,initialisation,no core seeds,tr_n20_m05_r2_k6_l3_s23,5,0.999208,0.008884,,26.84
+no_twocore,initialisation,no two-core seeds,tr_n20_m05_r2_k6_l3_s23,5,0.999258,0.011357,,30.52
+no_memetic,intensification,no memetic descent,tr_n20_m05_r2_k6_l3_s23,5,0.999024,0.012543,,26.62
+no_groupmove,intensification,no group moves,tr_n20_m05_r2_k6_l3_s23,5,0.999258,0.011357,,29.9
+no_ils,intensification,no final ILS,tr_n20_m05_r2_k6_l3_s23,5,0.999258,0.011357,,24.04
+no_epslns,middle of front,no eps-LNS,tr_n20_m05_r2_k6_l3_s23,5,0.999258,0.011357,,24.94
+no_gap,middle of front,no gap descent,tr_n20_m05_r2_k6_l3_s23,5,0.998959,0.011357,,26.64
+plain,all,plain NSGA-II,tr_n20_m05_r2_k6_l3_s23,5,0.997572,0.011108,,19.1
+reduced,simplified,no core/memetic/groupmove,tr_n20_m05_r2_k6_l3_s23,5,0.998664,0.01078,,24.08
+full,-,full algorithm,tr_n20_m10_r1_k6_l3_s37,5,0.994516,0.022156,,38.84
+no_exactpack,decoder,best-fit packing only,tr_n20_m10_r1_k6_l3_s37,5,0.995603,0.019895,,42.7
+no_core,initialisation,no core seeds,tr_n20_m10_r1_k6_l3_s37,5,0.99545,0.019361,,36.4
+no_twocore,initialisation,no two-core seeds,tr_n20_m10_r1_k6_l3_s37,5,0.994516,0.022156,,39.16
+no_memetic,intensification,no memetic descent,tr_n20_m10_r1_k6_l3_s37,5,0.994807,0.020782,,35.6
+no_groupmove,intensification,no group moves,tr_n20_m10_r1_k6_l3_s37,5,0.994516,0.022156,,38.84
+no_ils,intensification,no final ILS,tr_n20_m10_r1_k6_l3_s37,5,0.991873,0.023306,,32.62
+no_epslns,middle of front,no eps-LNS,tr_n20_m10_r1_k6_l3_s37,5,0.994497,0.022156,,31.3
+no_gap,middle of front,no gap descent,tr_n20_m10_r1_k6_l3_s37,5,0.993832,0.022722,,32.1
+plain,all,plain NSGA-II,tr_n20_m10_r1_k6_l3_s37,5,0.990398,0.024265,,23.06
+reduced,simplified,no core/memetic/groupmove,tr_n20_m10_r1_k6_l3_s37,5,0.996088,0.018264,,32.0
+full,-,full algorithm,tr_n30_m03_r2_k8_l4_s53,5,0.996179,0.016339,,39.9
+no_exactpack,decoder,best-fit packing only,tr_n30_m03_r2_k8_l4_s53,5,0.997049,0.012905,,43.0
+no_core,initialisation,no core seeds,tr_n30_m03_r2_k8_l4_s53,5,0.996179,0.016339,,38.62
+no_twocore,initialisation,no two-core seeds,tr_n30_m03_r2_k8_l4_s53,5,0.996179,0.016339,,41.98
+no_memetic,intensification,no memetic descent,tr_n30_m03_r2_k8_l4_s53,5,0.996697,0.016865,,38.12
+no_groupmove,intensification,no group moves,tr_n30_m03_r2_k8_l4_s53,5,0.996179,0.016339,,42.16
+no_ils,intensification,no final ILS,tr_n30_m03_r2_k8_l4_s53,5,0.995644,0.016339,,35.4
+no_epslns,middle of front,no eps-LNS,tr_n30_m03_r2_k8_l4_s53,5,0.99618,0.016339,,33.44
+no_gap,middle of front,no gap descent,tr_n30_m03_r2_k8_l4_s53,5,0.995095,0.018054,,34.78
+plain,all,plain NSGA-II,tr_n30_m03_r2_k8_l4_s53,5,0.994515,0.018491,,24.94
+reduced,simplified,no core/memetic/groupmove,tr_n30_m03_r2_k8_l4_s53,5,0.996697,0.016865,,34.28
+full,-,full algorithm,tr_n30_m05_r1_k8_l4_s71,5,0.999913,0.0049,,41.08
+no_exactpack,decoder,best-fit packing only,tr_n30_m05_r1_k8_l4_s71,5,0.999939,0.004847,,53.5
+no_core,initialisation,no core seeds,tr_n30_m05_r1_k8_l4_s71,5,0.999904,0.004359,,41.38
+no_twocore,initialisation,no two-core seeds,tr_n30_m05_r1_k8_l4_s71,5,0.999913,0.0049,,44.0
+no_memetic,intensification,no memetic descent,tr_n30_m05_r1_k8_l4_s71,5,0.999909,0.004183,,40.94
+no_groupmove,intensification,no group moves,tr_n30_m05_r1_k8_l4_s71,5,0.999913,0.0049,,44.42
+no_ils,intensification,no final ILS,tr_n30_m05_r1_k8_l4_s71,5,0.999913,0.0049,,32.36
+no_epslns,middle of front,no eps-LNS,tr_n30_m05_r1_k8_l4_s71,5,0.99991,0.0049,,40.36
+no_gap,middle of front,no gap descent,tr_n30_m05_r1_k8_l4_s71,5,0.999778,0.004934,,38.74
+plain,all,plain NSGA-II,tr_n30_m05_r1_k8_l4_s71,5,0.99987,0.004581,,26.6
+reduced,simplified,no core/memetic/groupmove,tr_n30_m05_r1_k8_l4_s71,5,0.999945,0.004311,,36.24
+full,-,full algorithm,tr_n30_m10_r2_k8_l4_s11,5,0.994764,0.01384,,84.14
+no_exactpack,decoder,best-fit packing only,tr_n30_m10_r2_k8_l4_s11,5,0.99477,0.011719,,105.56
+no_core,initialisation,no core seeds,tr_n30_m10_r2_k8_l4_s11,5,0.995336,0.012816,,84.88
+no_twocore,initialisation,no two-core seeds,tr_n30_m10_r2_k8_l4_s11,5,0.99506,0.013412,,86.74
+no_memetic,intensification,no memetic descent,tr_n30_m10_r2_k8_l4_s11,5,0.994236,0.0126,,82.74
+no_groupmove,intensification,no group moves,tr_n30_m10_r2_k8_l4_s11,5,0.994733,0.013405,,91.92
+no_ils,intensification,no final ILS,tr_n30_m10_r2_k8_l4_s11,5,0.994666,0.014317,,72.46
+no_epslns,middle of front,no eps-LNS,tr_n30_m10_r2_k8_l4_s11,5,0.994537,0.014285,,65.52
+no_gap,middle of front,no gap descent,tr_n30_m10_r2_k8_l4_s11,5,0.993069,0.016951,,66.02
+plain,all,plain NSGA-II,tr_n30_m10_r2_k8_l4_s11,5,0.993585,0.016731,,28.92
+reduced,simplified,no core/memetic/groupmove,tr_n30_m10_r2_k8_l4_s11,5,0.995311,0.01418,,76.94
+full,-,full algorithm,tr_n40_m03_r1_k10_l5_s23,5,0.994276,0.018744,0.216426,616.48
+no_exactpack,decoder,best-fit packing only,tr_n40_m03_r1_k10_l5_s23,5,0.990981,0.022581,0.224615,213.28
+no_core,initialisation,no core seeds,tr_n40_m03_r1_k10_l5_s23,5,0.990876,0.024752,0.214453,606.7
+no_twocore,initialisation,no two-core seeds,tr_n40_m03_r1_k10_l5_s23,5,0.992905,0.021891,0.250818,506.72
+no_memetic,intensification,no memetic descent,tr_n40_m03_r1_k10_l5_s23,5,0.994724,0.019774,0.23062,631.04
+no_groupmove,intensification,no group moves,tr_n40_m03_r1_k10_l5_s23,5,0.99432,0.018744,0.208236,722.78
+no_ils,intensification,no final ILS,tr_n40_m03_r1_k10_l5_s23,5,0.993971,0.018744,0.280389,286.54
+no_epslns,middle of front,no eps-LNS,tr_n40_m03_r1_k10_l5_s23,5,0.994257,0.018456,0.216426,664.34
+no_gap,middle of front,no gap descent,tr_n40_m03_r1_k10_l5_s23,5,0.992593,0.020161,0.216426,589.68
+plain,all,plain NSGA-II,tr_n40_m03_r1_k10_l5_s23,5,0.990882,0.022008,0.283837,240.54
+reduced,simplified,no core/memetic/groupmove,tr_n40_m03_r1_k10_l5_s23,5,0.993657,0.019381,0.23062,600.2
+full,-,full algorithm,tr_n40_m05_r2_k10_l5_s37,5,0.991284,0.016378,0.060539,106.2
+no_exactpack,decoder,best-fit packing only,tr_n40_m05_r2_k10_l5_s37,5,0.992116,0.015895,0.321761,154.04
+no_core,initialisation,no core seeds,tr_n40_m05_r2_k10_l5_s37,5,0.991991,0.015985,0.092409,98.08
+no_twocore,initialisation,no two-core seeds,tr_n40_m05_r2_k10_l5_s37,5,0.991284,0.016378,0.060539,111.12
+no_memetic,intensification,no memetic descent,tr_n40_m05_r2_k10_l5_s37,5,0.993653,0.015525,0.149001,98.9
+no_groupmove,intensification,no group moves,tr_n40_m05_r2_k10_l5_s37,5,0.990991,0.015655,0.223177,109.7
+no_ils,intensification,no final ILS,tr_n40_m05_r2_k10_l5_s37,5,0.990251,0.016442,1.093465,86.56
+no_epslns,middle of front,no eps-LNS,tr_n40_m05_r2_k10_l5_s37,5,0.991015,0.016883,0.060539,84.56
+no_gap,middle of front,no gap descent,tr_n40_m05_r2_k10_l5_s37,5,0.989059,0.018191,0.060539,83.5
+plain,all,plain NSGA-II,tr_n40_m05_r2_k10_l5_s37,5,0.988236,0.017455,1.11648,43.02
+reduced,simplified,no core/memetic/groupmove,tr_n40_m05_r2_k10_l5_s37,5,0.991937,0.015582,0.090523,100.76
+full,-,full algorithm,tr_n40_m10_r1_k10_l5_s53,5,0.99288,0.028132,0.132668,119.8
+no_exactpack,decoder,best-fit packing only,tr_n40_m10_r1_k10_l5_s53,5,0.992011,0.028082,0.136052,184.62
+no_core,initialisation,no core seeds,tr_n40_m10_r1_k10_l5_s53,5,0.992207,0.024791,0.130667,117.54
+no_twocore,initialisation,no two-core seeds,tr_n40_m10_r1_k10_l5_s53,5,0.992955,0.027442,0.136672,111.82
+no_memetic,intensification,no memetic descent,tr_n40_m10_r1_k10_l5_s53,5,0.992838,0.028244,0.130667,120.98
+no_groupmove,intensification,no group moves,tr_n40_m10_r1_k10_l5_s53,5,0.992511,0.028132,0.132049,130.78
+no_ils,intensification,no final ILS,tr_n40_m10_r1_k10_l5_s53,5,0.989338,0.032256,1.105192,88.8
+no_epslns,middle of front,no eps-LNS,tr_n40_m10_r1_k10_l5_s53,5,0.979451,0.033457,0.132668,93.84
+no_gap,middle of front,no gap descent,tr_n40_m10_r1_k10_l5_s53,5,0.991825,0.028902,0.132668,103.88
+plain,all,plain NSGA-II,tr_n40_m10_r1_k10_l5_s53,5,0.968141,0.043977,1.489721,38.7
+reduced,simplified,no core/memetic/groupmove,tr_n40_m10_r1_k10_l5_s53,5,0.99214,0.028956,0.130667,111.98
+full,-,full algorithm,tr_n50_m03_r2_k12_l6_s71,5,0.994345,0.020742,0.016812,314.88
+no_exactpack,decoder,best-fit packing only,tr_n50_m03_r2_k12_l6_s71,5,0.985146,0.023223,1.026042,452.44
+no_core,initialisation,no core seeds,tr_n50_m03_r2_k12_l6_s71,5,0.994968,0.021674,0.01713,317.08
+no_twocore,initialisation,no two-core seeds,tr_n50_m03_r2_k12_l6_s71,5,0.994606,0.02038,0.019846,289.1
+no_memetic,intensification,no memetic descent,tr_n50_m03_r2_k12_l6_s71,5,0.994945,0.022093,0.002678,310.16
+no_groupmove,intensification,no group moves,tr_n50_m03_r2_k12_l6_s71,5,0.994309,0.020847,0.015695,345.52
+no_ils,intensification,no final ILS,tr_n50_m03_r2_k12_l6_s71,5,0.993092,0.020847,0.279935,180.98
+no_epslns,middle of front,no eps-LNS,tr_n50_m03_r2_k12_l6_s71,5,0.994316,0.020742,0.016812,278.82
+no_gap,middle of front,no gap descent,tr_n50_m03_r2_k12_l6_s71,5,0.993106,0.022032,0.016812,272.42
+plain,all,plain NSGA-II,tr_n50_m03_r2_k12_l6_s71,5,0.989725,0.021774,0.552916,94.82
+reduced,simplified,no core/memetic/groupmove,tr_n50_m03_r2_k12_l6_s71,5,0.994563,0.021227,0.006841,319.0
+full,-,full algorithm,tr_n50_m05_r1_k12_l6_s11,5,0.979285,0.043222,0.235007,154.02
+no_exactpack,decoder,best-fit packing only,tr_n50_m05_r1_k12_l6_s11,5,0.969654,0.050709,0.297511,242.2
+no_core,initialisation,no core seeds,tr_n50_m05_r1_k12_l6_s11,5,0.976379,0.042263,0.197147,153.58
+no_twocore,initialisation,no two-core seeds,tr_n50_m05_r1_k12_l6_s11,5,0.972509,0.047818,0.341566,129.14
+no_memetic,intensification,no memetic descent,tr_n50_m05_r1_k12_l6_s11,5,0.980276,0.039711,0.281266,151.16
+no_groupmove,intensification,no group moves,tr_n50_m05_r1_k12_l6_s11,5,0.97921,0.042674,0.319814,165.22
+no_ils,intensification,no final ILS,tr_n50_m05_r1_k12_l6_s11,5,0.977359,0.045181,0.704885,87.82
+no_epslns,middle of front,no eps-LNS,tr_n50_m05_r1_k12_l6_s11,5,0.979201,0.04407,0.235007,142.88
+no_gap,middle of front,no gap descent,tr_n50_m05_r1_k12_l6_s11,5,0.961989,0.057419,0.235007,139.16
+plain,all,plain NSGA-II,tr_n50_m05_r1_k12_l6_s11,5,0.960375,0.066529,1.249656,62.72
+reduced,simplified,no core/memetic/groupmove,tr_n50_m05_r1_k12_l6_s11,5,0.969745,0.049013,0.252492,155.58
+full,-,full algorithm,tr_n50_m10_r2_k12_l6_s23,5,0.992845,0.020371,0.220793,275.74
+no_exactpack,decoder,best-fit packing only,tr_n50_m10_r2_k12_l6_s23,5,0.991525,0.021103,0.157656,377.84
+no_core,initialisation,no core seeds,tr_n50_m10_r2_k12_l6_s23,5,0.989424,0.021955,0.220054,272.08
+no_twocore,initialisation,no two-core seeds,tr_n50_m10_r2_k12_l6_s23,5,0.992845,0.020371,0.220793,316.12
+no_memetic,intensification,no memetic descent,tr_n50_m10_r2_k12_l6_s23,5,0.9903,0.021984,0.104164,271.52
+no_groupmove,intensification,no group moves,tr_n50_m10_r2_k12_l6_s23,5,0.992845,0.020371,0.220793,310.98
+no_ils,intensification,no final ILS,tr_n50_m10_r2_k12_l6_s23,5,0.99147,0.020689,1.278802,215.54
+no_epslns,middle of front,no eps-LNS,tr_n50_m10_r2_k12_l6_s23,5,0.993006,0.020589,0.220793,200.84
+no_gap,middle of front,no gap descent,tr_n50_m10_r2_k12_l6_s23,5,0.987403,0.027311,0.220793,205.48
+plain,all,plain NSGA-II,tr_n50_m10_r2_k12_l6_s23,5,0.973154,0.036792,4.45765,50.58
+reduced,simplified,no core/memetic/groupmove,tr_n50_m10_r2_k12_l6_s23,5,0.986944,0.025456,0.229038,272.0

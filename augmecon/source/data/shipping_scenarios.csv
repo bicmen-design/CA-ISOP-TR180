@@ -1,0 +1,23 @@
+scenario_id,perspective,platform_or_carrier,rule_type,order_min_tl,order_max_tl,max_desi,base_fee_tl,free_threshold_tl,vat_included,postal_fee_included,evidence_status,source_url,notes
+C01,consumer,Trendyol,fixed_fee_with_threshold,NA,NA,NA,59.99,350,unknown,unknown,USER_OBSERVATION_NOT_GENERALIZED,NA,Higher seller-specific thresholds were also discussed but not quantified
+C02,consumer,Amazon TR,fixed_fee_with_threshold,NA,NA,NA,49.90,500,unknown,unknown,USER_OBSERVATION_NOT_GENERALIZED,NA,Observed condition; not verified as platform-wide policy
+C03,consumer,Hepsiburada seller profile A,fixed_fee_with_threshold,NA,NA,NA,49.90,300,unknown,unknown,USER_OBSERVATION_NOT_GENERALIZED,NA,Seller-specific scenario
+C04,consumer,Hepsiburada seller profile B,fixed_fee_with_threshold,NA,NA,NA,49.90,3000,unknown,unknown,USER_OBSERVATION_NOT_GENERALIZED,NA,Seller-specific scenario
+S01,seller,PTT via n11,conditional_order_value,0,149.99,5,34.16,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S02,seller,Aras via n11,conditional_order_value,0,149.99,5,42.91,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S03,seller,Surat via n11,conditional_order_value,0,149.99,5,48.74,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S04,seller,Kolay Gelsin via n11,conditional_order_value,0,149.99,5,51.24,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S05,seller,DHL via n11,conditional_order_value,0,149.99,5,52.08,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S06,seller,Yurtici via n11,conditional_order_value,0,149.99,5,74.58,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S07,seller,PTT via n11,conditional_order_value,150,299.99,5,65.83,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S08,seller,Aras via n11,conditional_order_value,150,299.99,5,73.74,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S09,seller,Surat via n11,conditional_order_value,150,299.99,5,79.58,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S10,seller,Kolay Gelsin via n11,conditional_order_value,150,299.99,5,82.08,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S11,seller,DHL via n11,conditional_order_value,150,299.99,5,82.91,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S12,seller,Yurtici via n11,conditional_order_value,150,299.99,5,104.58,NA,false,false,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Excludes 20 percent VAT and postal service fee
+S13,seller,PTT via n11,desi_tariff_start,300,NA,NA,75.76,NA,false,unknown,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Starting or first-desi value only; not a complete tariff curve
+S14,seller,Aras via n11,desi_tariff_start,300,NA,NA,85.38,NA,false,unknown,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Starting or first-desi value only; not a complete tariff curve
+S15,seller,Surat via n11,desi_tariff_start,300,NA,NA,89.50,NA,false,unknown,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Starting or first-desi value only; not a complete tariff curve
+S16,seller,Kolay Gelsin via n11,desi_tariff_start,300,NA,NA,93.79,NA,false,unknown,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Starting or first-desi value only; not a complete tariff curve
+S17,seller,DHL e-Commerce via n11,desi_tariff_start,300,NA,NA,94.28,NA,false,unknown,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Starting or first-desi value only; not a complete tariff curve
+S18,seller,Yurtici via n11,desi_tariff_start,300,NA,NA,117.84,NA,false,unknown,SECONDARY_WEB_SOURCE_TRANSCRIBED,https://pazarus.io/kargo-fiyatlari/n11,Starting or first-desi value only; not a complete tariff curve

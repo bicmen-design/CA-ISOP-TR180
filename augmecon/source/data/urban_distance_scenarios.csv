@@ -1,0 +1,4 @@
+scenario,urban_distance_km,derivation,source_rows,status,notes
+short,2.1,minimum,U01:U06,DERIVED_FROM_OBSERVED_ROUTES,Sensitivity lower bound
+base,3.75,median,U01:U06,DERIVED_FROM_OBSERVED_ROUTES,Default model value; exact median of six routes
+long,6.6,maximum,U01:U06,DERIVED_FROM_OBSERVED_ROUTES,Sensitivity upper bound

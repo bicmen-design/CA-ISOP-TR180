@@ -1,0 +1,26 @@
+{
+  "instance": "tr_n20_m10_r1_k6_l3_s11",
+  "grid_points": 6,
+  "completed_grid_points": 6,
+  "grid_optimal": 4,
+  "grid_time_limit": 1,
+  "grid_infeasible": 0,
+  "grid_other": 1,
+  "certified_complete": false,
+  "pareto_points": 7,
+  "bounds": {
+    "cost": [
+      108408.0,
+      116948.0
+    ],
+    "carbon": [
+      3.2694065100000005,
+      6.456406245
+    ],
+    "time": [
+      1.0,
+      2.0
+    ]
+  },
+  "output": "C:\\Shopping_Optimization\\AUGMECON_Turkiye_Benchmark\\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\\results_FINAL_180\\tr_n20_m10_r1_k6_l3_s11\\final180_frozen_v1"
+}

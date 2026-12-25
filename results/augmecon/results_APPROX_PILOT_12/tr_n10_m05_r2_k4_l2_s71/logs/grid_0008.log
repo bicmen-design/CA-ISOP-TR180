@@ -1,0 +1,98 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Nov  4 14:39:06 2026
+
+Set parameter LogFile to value "C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\results_APPROX_PILOT_12\tr_n10_m05_r2_k4_l2_s71\logs\grid_0008.log"
+Set parameter TimeLimit to value 4.4827999999979511e+01
+Set parameter MIPGap to value 0.001
+Set parameter Threads to value 4
+Set parameter Seed to value 71
+Set parameter NumericFocus to value 0
+Read MIP start from file C:\AUGMECON_TR_FINAL_180_WINDOWS_v1_5\approx_reference\tr_n10_m05_r2_k4_l2_s71\solutions\anchor_carbon_warmstart.mst
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 10.0 (10240.2))
+
+CPU model: Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz, instruction set [SSE2|AVX]
+Thread count: 6 physical cores, 12 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  4.4827999999979511e+01
+MIPGap  0.001
+LogToConsole  0
+Seed  71
+Threads  4
+
+Optimize a model with 5737 rows, 2658 columns and 16705 nonzeros
+Model fingerprint: 0x2fac3f06
+Variable types: 368 continuous, 2290 integer (1790 binary)
+Coefficient statistics:
+  Matrix range     [2e-05, 1e+12]
+  Objective range  [5e-05, 7e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+12]
+Warning: Model contains large matrix coefficient range
+Warning: Model contains large rhs
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+
+User MIP start produced solution with objective 19602 (0.00s)
+Loaded user MIP start with objective 19602
+
+Presolve removed 3849 rows and 1533 columns
+Presolve time: 0.09s
+Presolved: 1888 rows, 1125 columns, 6919 nonzeros
+Variable types: 197 continuous, 928 integer (751 binary)
+
+Root relaxation: objective 1.936600e+04, 276 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 19365.9996    0   84 19602.0000 19365.9996  1.20%     -    0s
+H    0     0                    19561.999991 19365.9996  1.00%     -    0s
+     0     0 19365.9999    0   68 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   68 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   85 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   76 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   73 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   74 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   85 19562.0000 19365.9999  1.00%     -    0s
+     0     0 19365.9999    0   73 19562.0000 19365.9999  1.00%     -    0s
+H    0     0                    19531.999999 19365.9999  0.85%     -    0s
+H    0     0                    19531.999996 19365.9999  0.85%     -    0s
+     0     2 19365.9999    0   73 19532.0000 19365.9999  0.85%     -    0s
+H   63    65                    19531.999946 19365.9999  0.85%  19.1    0s
+H  940   673                    19465.999945 19365.9999  0.51%  32.6    1s
+H 1377   866                    19465.999895 19365.9999  0.51%  29.9    2s
+  2635  1273 19366.0000   28   97 19465.9999 19365.9999  0.51%  39.9    5s
+  7108  2882 19396.0000   25   75 19465.9999 19365.9999  0.51%  50.3   10s
+ 10553  4368 19455.9999   31   59 19465.9999 19365.9999  0.51%  55.3   15s
+ 14210  5557     cutoff   33      19465.9999 19366.0000  0.51%  58.9   20s
+ 16960  6289 infeasible   37      19465.9999 19366.0000  0.51%  61.4   25s
+ 21162  7711 19413.0000   46   73 19465.9999 19366.0000  0.51%  63.2   34s
+ 21169  7716 19383.0000   33   81 19465.9999 19366.0000  0.51%  63.2   35s
+ 21657  7919 19413.0000   42   34 19465.9999 19366.0000  0.51%  63.7   40s
+
+Cutting planes:
+  Learned: 17
+  Gomory: 59
+  Lift-and-project: 95
+  Cover: 49
+  Implied bound: 27
+  Projected implied bound: 7
+  Clique: 7
+  MIR: 349
+  Mixing: 8
+  StrongCG: 12
+  Flow cover: 489
+  Flow path: 2
+  GUB cover: 3
+  Zero half: 21
+  RLT: 24
+  Relax-and-lift: 24
+
+Explored 23224 nodes (1527549 simplex iterations) in 44.85 seconds (53.27 work units)
+Thread count was 4 (of 12 available processors)
+
+Solution count 8: 19466 19466 19466 ... 19602
+
+Time limit reached
+Best objective 1.946599989533e+04, best bound 1.936600000726e+04, gap 0.5137%

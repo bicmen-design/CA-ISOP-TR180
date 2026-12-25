@@ -1,0 +1,8 @@
+﻿instance,point_id,source,cost,carbon,actual_time,status
+tr_n40_m10_r2_k10_l5_s53,anchor_cost,anchor_incumbent,140669.0,5.215094550000001,3.0,OPTIMAL
+tr_n40_m10_r2_k10_l5_s53,grid_0006,approx_epsilon_grid,140893.0,5.297228270000001,2.0,OPTIMAL
+tr_n40_m10_r2_k10_l5_s53,grid_0005,approx_epsilon_grid,141069.0,4.3831191249999994,2.0,TIME_LIMIT
+tr_n40_m10_r2_k10_l5_s53,grid_0008,approx_epsilon_grid,141128.0,4.382498355000001,3.0,TIME_LIMIT
+tr_n40_m10_r2_k10_l5_s53,anchor_time,anchor_incumbent,143689.0,5.61243623,1.0,OPTIMAL
+tr_n40_m10_r2_k10_l5_s53,grid_0002,approx_epsilon_grid,144028.0,4.376416995,1.0,OPTIMAL
+tr_n40_m10_r2_k10_l5_s53,grid_0007,approx_epsilon_grid,149407.0,3.1539538699999996,1.0,TIME_LIMIT

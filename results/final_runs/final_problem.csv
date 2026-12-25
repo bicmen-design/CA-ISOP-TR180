@@ -1,0 +1,721 @@
+config,parameter,value,problem,seeds,hv_share,eps,lb_gap_pct,runtime_s
+full,proposed,full algorithm,tr_n05_m03_r1_k4_l2_s11,30,1.0,0.0,,10.756667
+plain,baseline,plain NSGA-II,tr_n05_m03_r1_k4_l2_s11,30,1.0,0.0,,9.92
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r1_k4_l2_s11,30,1.0,0.0,,7.35
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r1_k4_l2_s11,30,1.0,0.0,,7.276667
+full,proposed,full algorithm,tr_n05_m03_r1_k4_l2_s23,30,1.0,0.0,,8.876667
+plain,baseline,plain NSGA-II,tr_n05_m03_r1_k4_l2_s23,30,1.0,0.0,,7.743333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r1_k4_l2_s23,30,1.0,0.0,,5.47
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r1_k4_l2_s23,30,1.0,0.0,,5.453333
+full,proposed,full algorithm,tr_n05_m03_r1_k4_l2_s37,30,1.0,0.0,,9.343333
+plain,baseline,plain NSGA-II,tr_n05_m03_r1_k4_l2_s37,30,1.0,0.0,,8.32
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r1_k4_l2_s37,30,1.0,0.0,,3.63
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r1_k4_l2_s37,30,1.0,0.0,,3.493333
+full,proposed,full algorithm,tr_n05_m03_r1_k4_l2_s53,30,1.0,0.0,,8.036667
+plain,baseline,plain NSGA-II,tr_n05_m03_r1_k4_l2_s53,30,1.0,0.0,,7.163333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r1_k4_l2_s53,30,1.0,0.0,,2.403333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r1_k4_l2_s53,30,1.0,0.0,,2.42
+full,proposed,full algorithm,tr_n05_m03_r1_k4_l2_s71,30,1.0,0.0,,10.61
+plain,baseline,plain NSGA-II,tr_n05_m03_r1_k4_l2_s71,30,1.0,0.0,,9.453333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r1_k4_l2_s71,30,1.0,0.0,,10.246667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r1_k4_l2_s71,30,1.0,0.0,,8.99
+full,proposed,full algorithm,tr_n05_m03_r2_k4_l2_s11,30,1.0,0.0,,10.226667
+plain,baseline,plain NSGA-II,tr_n05_m03_r2_k4_l2_s11,30,1.0,0.0,,9.836667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r2_k4_l2_s11,30,1.0,0.0,,2.673333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r2_k4_l2_s11,30,1.0,0.0,,2.61
+full,proposed,full algorithm,tr_n05_m03_r2_k4_l2_s23,30,1.0,0.0,,11.88
+plain,baseline,plain NSGA-II,tr_n05_m03_r2_k4_l2_s23,30,1.0,0.0,,10.886667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r2_k4_l2_s23,30,0.999942,0.005825,,13.023333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r2_k4_l2_s23,30,0.999942,0.005825,,11.013333
+full,proposed,full algorithm,tr_n05_m03_r2_k4_l2_s37,30,1.0,0.0,,9.416667
+plain,baseline,plain NSGA-II,tr_n05_m03_r2_k4_l2_s37,30,1.0,0.0,,8.646667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r2_k4_l2_s37,30,1.0,0.0,,10.096667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r2_k4_l2_s37,30,1.0,0.0,,8.763333
+full,proposed,full algorithm,tr_n05_m03_r2_k4_l2_s53,30,1.0,0.0,,12.983333
+plain,baseline,plain NSGA-II,tr_n05_m03_r2_k4_l2_s53,30,1.0,0.0,,11.043333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r2_k4_l2_s53,30,1.0,0.0,,23.46
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r2_k4_l2_s53,30,1.0,0.0,,12.91
+full,proposed,full algorithm,tr_n05_m03_r2_k4_l2_s71,30,1.0,0.0,,11.033333
+plain,baseline,plain NSGA-II,tr_n05_m03_r2_k4_l2_s71,30,1.0,0.0,,9.313333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m03_r2_k4_l2_s71,30,1.0,0.0,,36.316667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m03_r2_k4_l2_s71,30,1.0,0.0,,11.033333
+full,proposed,full algorithm,tr_n05_m05_r1_k4_l2_s11,30,1.0,0.0,,10.963333
+plain,baseline,plain NSGA-II,tr_n05_m05_r1_k4_l2_s11,30,1.0,0.0,,10.443333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r1_k4_l2_s11,30,1.0,0.0,,7.72
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r1_k4_l2_s11,30,1.0,0.0,,7.51
+full,proposed,full algorithm,tr_n05_m05_r1_k4_l2_s23,30,1.0,0.0,,9.79
+plain,baseline,plain NSGA-II,tr_n05_m05_r1_k4_l2_s23,30,1.0,0.0,,8.45
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r1_k4_l2_s23,30,1.0,0.0,,3.776667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r1_k4_l2_s23,30,1.0,0.0,,3.82
+full,proposed,full algorithm,tr_n05_m05_r1_k4_l2_s37,30,1.0,0.0,,9.7
+plain,baseline,plain NSGA-II,tr_n05_m05_r1_k4_l2_s37,30,1.0,0.0,,8.786667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r1_k4_l2_s37,30,1.0,0.0,,7.466667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r1_k4_l2_s37,30,1.0,0.0,,7.066667
+full,proposed,full algorithm,tr_n05_m05_r1_k4_l2_s53,30,1.0,0.0,,13.026667
+plain,baseline,plain NSGA-II,tr_n05_m05_r1_k4_l2_s53,30,1.0,0.0,,10.76
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r1_k4_l2_s53,30,1.0,0.0,,18.023333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r1_k4_l2_s53,30,1.0,0.0,,13.03
+full,proposed,full algorithm,tr_n05_m05_r1_k4_l2_s71,30,1.0,0.0,,13.83
+plain,baseline,plain NSGA-II,tr_n05_m05_r1_k4_l2_s71,30,1.0,0.0,,11.856667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r1_k4_l2_s71,30,1.0,0.0,,11.003333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r1_k4_l2_s71,30,1.0,0.0,,13.83
+full,proposed,full algorithm,tr_n05_m05_r2_k4_l2_s11,30,1.0,0.0,,11.623333
+plain,baseline,plain NSGA-II,tr_n05_m05_r2_k4_l2_s11,30,1.0,0.0,,10.22
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r2_k4_l2_s11,30,1.0,0.0,,60.68
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r2_k4_l2_s11,30,1.0,0.0,,11.623333
+full,proposed,full algorithm,tr_n05_m05_r2_k4_l2_s23,30,1.0,0.0,,12.006667
+plain,baseline,plain NSGA-II,tr_n05_m05_r2_k4_l2_s23,30,1.0,0.0,,11.263333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r2_k4_l2_s23,30,1.0,0.0,,40.313333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r2_k4_l2_s23,30,1.0,0.0,,12.006667
+full,proposed,full algorithm,tr_n05_m05_r2_k4_l2_s37,30,1.0,0.0,,11.19
+plain,baseline,plain NSGA-II,tr_n05_m05_r2_k4_l2_s37,30,1.0,0.0,,9.7
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r2_k4_l2_s37,30,1.0,0.0,,29.33
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r2_k4_l2_s37,30,1.0,0.0,,11.19
+full,proposed,full algorithm,tr_n05_m05_r2_k4_l2_s53,30,1.0,0.0,,14.353333
+plain,baseline,plain NSGA-II,tr_n05_m05_r2_k4_l2_s53,30,1.0,0.0,,12.05
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r2_k4_l2_s53,30,1.0,0.0,,16.98
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r2_k4_l2_s53,30,1.0,0.0,,14.353333
+full,proposed,full algorithm,tr_n05_m05_r2_k4_l2_s71,30,1.0,0.0,,12.723333
+plain,baseline,plain NSGA-II,tr_n05_m05_r2_k4_l2_s71,30,1.0,0.0,,11.066667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m05_r2_k4_l2_s71,30,1.0,0.0,,52.336667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m05_r2_k4_l2_s71,30,1.0,0.0,,12.723333
+full,proposed,full algorithm,tr_n05_m10_r1_k4_l2_s11,30,1.0,0.0,,12.563333
+plain,baseline,plain NSGA-II,tr_n05_m10_r1_k4_l2_s11,30,1.0,0.0,,10.733333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r1_k4_l2_s11,30,1.0,0.0,,31.416667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r1_k4_l2_s11,30,1.0,0.0,,12.563333
+full,proposed,full algorithm,tr_n05_m10_r1_k4_l2_s23,30,1.0,0.0,,13.34
+plain,baseline,plain NSGA-II,tr_n05_m10_r1_k4_l2_s23,30,1.0,0.0,,11.69
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r1_k4_l2_s23,30,1.0,0.0,,15.983333
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r1_k4_l2_s23,30,1.0,0.0,,13.36
+full,proposed,full algorithm,tr_n05_m10_r1_k4_l2_s37,30,1.0,0.0,,13.193333
+plain,baseline,plain NSGA-II,tr_n05_m10_r1_k4_l2_s37,30,1.0,0.0,,10.82
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r1_k4_l2_s37,30,1.0,0.0,,68.856667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r1_k4_l2_s37,30,1.0,0.0,,13.193333
+full,proposed,full algorithm,tr_n05_m10_r1_k4_l2_s53,30,1.0,0.0,,13.67
+plain,baseline,plain NSGA-II,tr_n05_m10_r1_k4_l2_s53,30,1.0,0.0,,11.413333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r1_k4_l2_s53,30,1.0,0.0,,47.77
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r1_k4_l2_s53,30,1.0,0.0,,13.67
+full,proposed,full algorithm,tr_n05_m10_r1_k4_l2_s71,30,1.0,0.0,,16.136667
+plain,baseline,plain NSGA-II,tr_n05_m10_r1_k4_l2_s71,30,1.0,0.0,,13.79
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r1_k4_l2_s71,30,1.0,0.0,,14.67
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r1_k4_l2_s71,30,1.0,0.0,,16.236667
+full,proposed,full algorithm,tr_n05_m10_r2_k4_l2_s11,30,1.0,0.0,,13.316667
+plain,baseline,plain NSGA-II,tr_n05_m10_r2_k4_l2_s11,30,1.0,0.0,,12.0
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r2_k4_l2_s11,30,0.999891,0.003444,,14.096667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r2_k4_l2_s11,30,0.999854,0.004592,,13.353333
+full,proposed,full algorithm,tr_n05_m10_r2_k4_l2_s23,30,1.0,0.0,,14.736667
+plain,baseline,plain NSGA-II,tr_n05_m10_r2_k4_l2_s23,30,1.0,0.0,,11.843333
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r2_k4_l2_s23,30,1.0,0.0,,31.056667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r2_k4_l2_s23,30,1.0,0.0,,14.736667
+full,proposed,full algorithm,tr_n05_m10_r2_k4_l2_s37,30,1.0,0.0,,11.956667
+plain,baseline,plain NSGA-II,tr_n05_m10_r2_k4_l2_s37,30,1.0,0.0,,10.59
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r2_k4_l2_s37,30,1.0,0.0,,27.576667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r2_k4_l2_s37,30,1.0,0.0,,11.956667
+full,proposed,full algorithm,tr_n05_m10_r2_k4_l2_s53,30,1.0,0.0,,16.116667
+plain,baseline,plain NSGA-II,tr_n05_m10_r2_k4_l2_s53,30,1.0,0.0,,12.726667
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r2_k4_l2_s53,30,1.0,0.0,,82.6
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r2_k4_l2_s53,30,1.0,0.0,,16.116667
+full,proposed,full algorithm,tr_n05_m10_r2_k4_l2_s71,30,1.0,0.0,,13.506667
+plain,baseline,plain NSGA-II,tr_n05_m10_r2_k4_l2_s71,30,1.0,0.0,,11.26
+moeadE,baseline,"MOEA/D, equal evals",tr_n05_m10_r2_k4_l2_s71,30,0.999986,0.001153,,13.046667
+moeadT,baseline,"MOEA/D, equal time",tr_n05_m10_r2_k4_l2_s71,30,0.999977,0.001492,,13.536667
+full,proposed,full algorithm,tr_n10_m03_r1_k4_l2_s11,30,0.999953,0.001431,,14.336667
+plain,baseline,plain NSGA-II,tr_n10_m03_r1_k4_l2_s11,30,0.999934,0.002056,,13.183333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r1_k4_l2_s11,30,0.999983,0.000501,,10.233333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r1_k4_l2_s11,30,0.999995,0.000123,,14.446667
+full,proposed,full algorithm,tr_n10_m03_r1_k4_l2_s23,30,1.0,0.0,,10.37
+plain,baseline,plain NSGA-II,tr_n10_m03_r1_k4_l2_s23,30,1.0,0.0,,9.053333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r1_k4_l2_s23,30,1.0,0.0,,30.506667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r1_k4_l2_s23,30,1.0,0.0,,10.37
+full,proposed,full algorithm,tr_n10_m03_r1_k4_l2_s37,30,1.0,0.0,,14.786667
+plain,baseline,plain NSGA-II,tr_n10_m03_r1_k4_l2_s37,30,0.999936,0.001904,,13.383333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r1_k4_l2_s37,30,0.999969,0.001982,,19.986667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r1_k4_l2_s37,30,0.999965,0.002002,,14.886667
+full,proposed,full algorithm,tr_n10_m03_r1_k4_l2_s53,30,0.999995,0.000217,,14.676667
+plain,baseline,plain NSGA-II,tr_n10_m03_r1_k4_l2_s53,30,0.999988,0.000547,,13.32
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r1_k4_l2_s53,30,0.999986,0.001479,,12.883333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r1_k4_l2_s53,30,0.999989,0.001182,,14.87
+full,proposed,full algorithm,tr_n10_m03_r1_k4_l2_s71,30,1.0,0.0,,14.056667
+plain,baseline,plain NSGA-II,tr_n10_m03_r1_k4_l2_s71,30,1.0,0.0,,12.383333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r1_k4_l2_s71,30,0.999999,0.000435,,27.95
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r1_k4_l2_s71,30,0.999998,0.00087,,14.056667
+full,proposed,full algorithm,tr_n10_m03_r2_k4_l2_s11,30,1.0,0.0,,13.796667
+plain,baseline,plain NSGA-II,tr_n10_m03_r2_k4_l2_s11,30,1.0,0.0,,12.146667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r2_k4_l2_s11,30,1.0,0.0,,17.933333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r2_k4_l2_s11,30,1.0,0.0,,13.82
+full,proposed,full algorithm,tr_n10_m03_r2_k4_l2_s23,30,0.999846,0.00248,,19.543333
+plain,baseline,plain NSGA-II,tr_n10_m03_r2_k4_l2_s23,30,0.997665,0.020641,,16.173333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r2_k4_l2_s23,30,0.999343,0.013391,,9.786667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r2_k4_l2_s23,30,0.999946,0.007285,,20.016667
+full,proposed,full algorithm,tr_n10_m03_r2_k4_l2_s37,30,1.0,0.0,,13.053333
+plain,baseline,plain NSGA-II,tr_n10_m03_r2_k4_l2_s37,30,1.0,0.0,,10.78
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r2_k4_l2_s37,30,1.0,0.0,,5.516667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r2_k4_l2_s37,30,1.0,0.0,,13.16
+full,proposed,full algorithm,tr_n10_m03_r2_k4_l2_s53,30,0.999856,0.012928,,20.573333
+plain,baseline,plain NSGA-II,tr_n10_m03_r2_k4_l2_s53,30,0.999608,0.020901,,15.94
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r2_k4_l2_s53,30,0.999156,0.026161,,7.843333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r2_k4_l2_s53,30,0.999502,0.023856,,21.503333
+full,proposed,full algorithm,tr_n10_m03_r2_k4_l2_s71,30,1.0,0.0,,12.486667
+plain,baseline,plain NSGA-II,tr_n10_m03_r2_k4_l2_s71,30,1.0,0.0,,11.843333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m03_r2_k4_l2_s71,30,1.0,0.0,,34.556667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m03_r2_k4_l2_s71,30,1.0,0.0,,12.486667
+full,proposed,full algorithm,tr_n10_m05_r1_k4_l2_s11,30,0.990083,0.032056,,17.686667
+plain,baseline,plain NSGA-II,tr_n10_m05_r1_k4_l2_s11,30,0.986794,0.035035,,15.81
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r1_k4_l2_s11,30,0.987462,0.035167,,9.053333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r1_k4_l2_s11,30,0.991215,0.030154,,17.863333
+full,proposed,full algorithm,tr_n10_m05_r1_k4_l2_s23,30,1.0,0.0,,14.393333
+plain,baseline,plain NSGA-II,tr_n10_m05_r1_k4_l2_s23,30,1.0,0.0,,12.703333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r1_k4_l2_s23,30,1.0,0.0,,12.316667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r1_k4_l2_s23,30,1.0,0.0,,14.493333
+full,proposed,full algorithm,tr_n10_m05_r1_k4_l2_s37,30,1.0,0.000297,,21.91
+plain,baseline,plain NSGA-II,tr_n10_m05_r1_k4_l2_s37,30,0.999998,0.000566,,16.726667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r1_k4_l2_s37,30,0.999988,0.003085,,11.623333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r1_k4_l2_s37,30,0.999995,0.002228,,23.84
+full,proposed,full algorithm,tr_n10_m05_r1_k4_l2_s53,30,0.999996,0.000373,,15.94
+plain,baseline,plain NSGA-II,tr_n10_m05_r1_k4_l2_s53,30,0.999965,0.002888,,13.096667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r1_k4_l2_s53,30,0.999388,0.01867,,8.316667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r1_k4_l2_s53,30,0.999749,0.010506,,16.263333
+full,proposed,full algorithm,tr_n10_m05_r1_k4_l2_s71,30,1.0,0.0,,14.073333
+plain,baseline,plain NSGA-II,tr_n10_m05_r1_k4_l2_s71,30,1.0,0.0,,13.043333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r1_k4_l2_s71,30,1.0,0.0,,53.35
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r1_k4_l2_s71,30,1.0,0.0,,14.086667
+full,proposed,full algorithm,tr_n10_m05_r2_k4_l2_s11,30,0.998845,0.01082,,16.55
+plain,baseline,plain NSGA-II,tr_n10_m05_r2_k4_l2_s11,30,0.998439,0.012199,,13.503333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r2_k4_l2_s11,30,0.998138,0.014711,,13.576667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r2_k4_l2_s11,30,0.998143,0.014501,,16.653333
+full,proposed,full algorithm,tr_n10_m05_r2_k4_l2_s23,30,1.0,0.0,,15.706667
+plain,baseline,plain NSGA-II,tr_n10_m05_r2_k4_l2_s23,30,0.999999,0.000412,,12.503333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r2_k4_l2_s23,30,0.999932,0.0018,,15.203333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r2_k4_l2_s23,30,0.999848,0.001792,,15.766667
+full,proposed,full algorithm,tr_n10_m05_r2_k4_l2_s37,30,1.0,0.0,,16.45
+plain,baseline,plain NSGA-II,tr_n10_m05_r2_k4_l2_s37,30,0.999996,3.7e-05,,12.513333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r2_k4_l2_s37,30,0.999997,0.00269,,11.86
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r2_k4_l2_s37,30,0.999998,0.001953,,16.9
+full,proposed,full algorithm,tr_n10_m05_r2_k4_l2_s53,30,0.997796,0.010651,,22.913333
+plain,baseline,plain NSGA-II,tr_n10_m05_r2_k4_l2_s53,30,0.996507,0.011011,,17.256667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r2_k4_l2_s53,30,0.998909,0.010165,,8.97
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r2_k4_l2_s53,30,0.99955,0.008695,,24.736667
+full,proposed,full algorithm,tr_n10_m05_r2_k4_l2_s71,30,1.0,0.0,,16.1
+plain,baseline,plain NSGA-II,tr_n10_m05_r2_k4_l2_s71,30,1.0,0.0,,12.463333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m05_r2_k4_l2_s71,30,0.999762,0.00251,,8.116667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m05_r2_k4_l2_s71,30,0.999907,0.001255,,16.16
+full,proposed,full algorithm,tr_n10_m10_r1_k4_l2_s11,30,0.979831,0.049405,,17.45
+plain,baseline,plain NSGA-II,tr_n10_m10_r1_k4_l2_s11,30,0.971628,0.06323,,14.876667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r1_k4_l2_s11,30,0.981893,0.045126,,6.286667
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r1_k4_l2_s11,30,0.990485,0.021659,,18.033333
+full,proposed,full algorithm,tr_n10_m10_r1_k4_l2_s23,30,0.990517,0.028625,,16.873333
+plain,baseline,plain NSGA-II,tr_n10_m10_r1_k4_l2_s23,30,0.990302,0.029048,,14.04
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r1_k4_l2_s23,30,0.989245,0.031795,,6.013333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r1_k4_l2_s23,30,0.990001,0.028212,,17.393333
+full,proposed,full algorithm,tr_n10_m10_r1_k4_l2_s37,30,0.999193,0.017677,,17.403333
+plain,baseline,plain NSGA-II,tr_n10_m10_r1_k4_l2_s37,30,0.997977,0.022158,,14.286667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r1_k4_l2_s37,30,0.997797,0.022834,,10.393333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r1_k4_l2_s37,30,0.997839,0.022834,,17.56
+full,proposed,full algorithm,tr_n10_m10_r1_k4_l2_s53,30,0.999814,0.007496,,25.746667
+plain,baseline,plain NSGA-II,tr_n10_m10_r1_k4_l2_s53,30,0.999212,0.008399,,16.773333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r1_k4_l2_s53,30,0.999162,0.010281,,8.763333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r1_k4_l2_s53,30,0.999805,0.006552,,28.77
+full,proposed,full algorithm,tr_n10_m10_r1_k4_l2_s71,30,0.997892,0.02135,,20.063333
+plain,baseline,plain NSGA-II,tr_n10_m10_r1_k4_l2_s71,30,0.998724,0.018951,,14.776667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r1_k4_l2_s71,30,0.998107,0.020926,,15.243333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r1_k4_l2_s71,30,0.998144,0.020788,,20.73
+full,proposed,full algorithm,tr_n10_m10_r2_k4_l2_s11,30,0.992638,0.029574,,21.973333
+plain,baseline,plain NSGA-II,tr_n10_m10_r2_k4_l2_s11,30,0.989657,0.0339,,15.696667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r2_k4_l2_s11,30,0.993067,0.024828,,8.68
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r2_k4_l2_s11,30,0.994554,0.022912,,22.876667
+full,proposed,full algorithm,tr_n10_m10_r2_k4_l2_s23,30,0.999382,0.004281,,22.886667
+plain,baseline,plain NSGA-II,tr_n10_m10_r2_k4_l2_s23,30,0.999339,0.005251,,16.03
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r2_k4_l2_s23,30,0.998387,0.010444,,11.763333
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r2_k4_l2_s23,30,0.999273,0.006115,,23.696667
+full,proposed,full algorithm,tr_n10_m10_r2_k4_l2_s37,30,0.998039,0.00688,,28.076667
+plain,baseline,plain NSGA-II,tr_n10_m10_r2_k4_l2_s37,30,0.954753,0.128652,,17.653333
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r2_k4_l2_s37,30,0.957025,0.119527,,10.69
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r2_k4_l2_s37,30,0.993505,0.020542,,33.006667
+full,proposed,full algorithm,tr_n10_m10_r2_k4_l2_s53,30,0.997061,0.0227,,26.513333
+plain,baseline,plain NSGA-II,tr_n10_m10_r2_k4_l2_s53,30,0.991199,0.058659,,17.216667
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r2_k4_l2_s53,30,0.992321,0.053979,,10.91
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r2_k4_l2_s53,30,0.99373,0.051668,,27.566667
+full,proposed,full algorithm,tr_n10_m10_r2_k4_l2_s71,30,0.998542,0.015734,,24.646667
+plain,baseline,plain NSGA-II,tr_n10_m10_r2_k4_l2_s71,30,0.995089,0.020681,,15.95
+moeadE,baseline,"MOEA/D, equal evals",tr_n10_m10_r2_k4_l2_s71,30,0.995313,0.020269,,10.21
+moeadT,baseline,"MOEA/D, equal time",tr_n10_m10_r2_k4_l2_s71,30,0.997031,0.016521,,26.586667
+full,proposed,full algorithm,tr_n20_m03_r1_k6_l3_s11,30,0.999263,0.010118,,35.866667
+plain,baseline,plain NSGA-II,tr_n20_m03_r1_k6_l3_s11,30,0.999025,0.011109,,28.676667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r1_k6_l3_s11,30,0.999244,0.009172,,16.876667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r1_k6_l3_s11,30,0.999519,0.008123,,37.98
+full,proposed,full algorithm,tr_n20_m03_r1_k6_l3_s23,30,0.99896,0.002776,,16.58
+plain,baseline,plain NSGA-II,tr_n20_m03_r1_k6_l3_s23,30,0.998604,0.00347,,13.74
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r1_k6_l3_s23,30,0.997751,0.004858,,33.996667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r1_k6_l3_s23,30,0.996591,0.00694,,16.58
+full,proposed,full algorithm,tr_n20_m03_r1_k6_l3_s37,30,1.0,0.0,,19.563333
+plain,baseline,plain NSGA-II,tr_n20_m03_r1_k6_l3_s37,30,1.0,0.0,,14.556667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r1_k6_l3_s37,30,0.999995,0.002301,,12.81
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r1_k6_l3_s37,30,0.999997,0.001653,,19.88
+full,proposed,full algorithm,tr_n20_m03_r1_k6_l3_s53,30,0.999991,0.002363,,27.146667
+plain,baseline,plain NSGA-II,tr_n20_m03_r1_k6_l3_s53,30,0.999929,0.004491,,21.536667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r1_k6_l3_s53,30,0.999901,0.017007,,31.223333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r1_k6_l3_s53,30,0.999875,0.018559,,27.463333
+full,proposed,full algorithm,tr_n20_m03_r1_k6_l3_s71,30,0.999625,0.004293,,19.583333
+plain,baseline,plain NSGA-II,tr_n20_m03_r1_k6_l3_s71,30,0.999028,0.01039,,17.023333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r1_k6_l3_s71,30,0.999514,0.008965,,12.3
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r1_k6_l3_s71,30,0.999705,0.007838,,19.92
+full,proposed,full algorithm,tr_n20_m03_r2_k6_l3_s11,30,0.999039,0.019631,,29.943333
+plain,baseline,plain NSGA-II,tr_n20_m03_r2_k6_l3_s11,30,0.999169,0.018337,,20.76
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r2_k6_l3_s11,30,0.998315,0.021421,,11.043333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r2_k6_l3_s11,30,0.998848,0.02032,,33.616667
+full,proposed,full algorithm,tr_n20_m03_r2_k6_l3_s23,30,0.999819,0.014521,,27.963333
+plain,baseline,plain NSGA-II,tr_n20_m03_r2_k6_l3_s23,30,0.99975,0.015251,,18.603333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r2_k6_l3_s23,30,0.99957,0.017851,,11.433333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r2_k6_l3_s23,30,0.999874,0.012689,,29.673333
+full,proposed,full algorithm,tr_n20_m03_r2_k6_l3_s37,30,0.999292,0.0158,,25.326667
+plain,baseline,plain NSGA-II,tr_n20_m03_r2_k6_l3_s37,30,0.997348,0.018877,,18.64
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r2_k6_l3_s37,30,0.996005,0.021376,,10.866667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r2_k6_l3_s37,30,0.999129,0.009765,,26.87
+full,proposed,full algorithm,tr_n20_m03_r2_k6_l3_s53,30,0.985555,0.040473,,29.15
+plain,baseline,plain NSGA-II,tr_n20_m03_r2_k6_l3_s53,30,0.981459,0.041695,,19.563333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r2_k6_l3_s53,30,0.982365,0.040511,,11.316667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r2_k6_l3_s53,30,0.986605,0.03851,,34.226667
+full,proposed,full algorithm,tr_n20_m03_r2_k6_l3_s71,30,0.988011,0.049249,,34.353333
+plain,baseline,plain NSGA-II,tr_n20_m03_r2_k6_l3_s71,30,0.98274,0.064081,,22.043333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m03_r2_k6_l3_s71,30,0.989663,0.042635,,13.226667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m03_r2_k6_l3_s71,30,0.995188,0.025836,,37.603333
+full,proposed,full algorithm,tr_n20_m05_r1_k6_l3_s11,30,0.999109,0.006807,,23.013333
+plain,baseline,plain NSGA-II,tr_n20_m05_r1_k6_l3_s11,30,0.998994,0.007069,,17.203333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r1_k6_l3_s11,30,0.998378,0.010494,,9.713333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r1_k6_l3_s11,30,0.998732,0.008386,,25.556667
+full,proposed,full algorithm,tr_n20_m05_r1_k6_l3_s23,30,0.996239,0.036862,,34.566667
+plain,baseline,plain NSGA-II,tr_n20_m05_r1_k6_l3_s23,30,0.991967,0.048664,,21.3
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r1_k6_l3_s23,30,0.992541,0.046001,,16.76
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r1_k6_l3_s23,30,0.992802,0.045951,,37.853333
+full,proposed,full algorithm,tr_n20_m05_r1_k6_l3_s37,30,0.999928,0.002172,,24.103333
+plain,baseline,plain NSGA-II,tr_n20_m05_r1_k6_l3_s37,30,0.999881,0.001962,,17.61
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r1_k6_l3_s37,30,0.999568,0.006868,,11.14
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r1_k6_l3_s37,30,0.999723,0.005695,,25.363333
+full,proposed,full algorithm,tr_n20_m05_r1_k6_l3_s53,30,0.998557,0.040285,,27.62
+plain,baseline,plain NSGA-II,tr_n20_m05_r1_k6_l3_s53,30,0.996105,0.041174,,18.233333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r1_k6_l3_s53,30,0.996395,0.04723,,12.503333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r1_k6_l3_s53,30,0.998149,0.042688,,29.09
+full,proposed,full algorithm,tr_n20_m05_r1_k6_l3_s71,30,0.994888,0.020175,,27.716667
+plain,baseline,plain NSGA-II,tr_n20_m05_r1_k6_l3_s71,30,0.992574,0.022747,,19.67
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r1_k6_l3_s71,30,0.993878,0.019879,,10.676667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r1_k6_l3_s71,30,0.995654,0.017602,,33.24
+full,proposed,full algorithm,tr_n20_m05_r2_k6_l3_s11,30,0.993705,0.030902,,36.903333
+plain,baseline,plain NSGA-II,tr_n20_m05_r2_k6_l3_s11,30,0.992814,0.030975,,23.86
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r2_k6_l3_s11,30,0.988931,0.055227,,13.056667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r2_k6_l3_s11,30,0.996093,0.019334,,44.96
+full,proposed,full algorithm,tr_n20_m05_r2_k6_l3_s23,30,0.99886,0.011381,,27.143333
+plain,baseline,plain NSGA-II,tr_n20_m05_r2_k6_l3_s23,30,0.998254,0.01276,,17.506667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r2_k6_l3_s23,30,0.997333,0.016303,,10.94
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r2_k6_l3_s23,30,0.99806,0.012007,,28.23
+full,proposed,full algorithm,tr_n20_m05_r2_k6_l3_s37,30,0.998924,0.008142,,39.92
+plain,baseline,plain NSGA-II,tr_n20_m05_r2_k6_l3_s37,30,0.996793,0.016642,,22.403333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r2_k6_l3_s37,30,0.997126,0.016403,,13.75
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r2_k6_l3_s37,30,0.997762,0.016193,,48.62
+full,proposed,full algorithm,tr_n20_m05_r2_k6_l3_s53,30,0.980316,0.043159,,44.34
+plain,baseline,plain NSGA-II,tr_n20_m05_r2_k6_l3_s53,30,0.976282,0.044818,,21.836667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r2_k6_l3_s53,30,0.976248,0.052498,,11.64
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r2_k6_l3_s53,30,0.986179,0.040839,,58.023333
+full,proposed,full algorithm,tr_n20_m05_r2_k6_l3_s71,30,0.998679,0.010667,,35.873333
+plain,baseline,plain NSGA-II,tr_n20_m05_r2_k6_l3_s71,30,0.997587,0.011335,,21.813333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m05_r2_k6_l3_s71,30,0.997695,0.013011,,12.08
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m05_r2_k6_l3_s71,30,0.998693,0.010326,,40.166667
+full,proposed,full algorithm,tr_n20_m10_r1_k6_l3_s11,30,0.998263,0.008817,,40.296667
+plain,baseline,plain NSGA-II,tr_n20_m10_r1_k6_l3_s11,30,0.988407,0.167696,,21.223333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r1_k6_l3_s11,30,0.987085,0.202008,,12.896667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r1_k6_l3_s11,30,0.992199,0.136319,,53.106667
+full,proposed,full algorithm,tr_n20_m10_r1_k6_l3_s23,30,0.9946,0.024928,,40.4
+plain,baseline,plain NSGA-II,tr_n20_m10_r1_k6_l3_s23,30,0.992179,0.026818,,22.173333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r1_k6_l3_s23,30,0.992761,0.02712,,12.093333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r1_k6_l3_s23,30,0.994936,0.024845,,56.486667
+full,proposed,full algorithm,tr_n20_m10_r1_k6_l3_s37,30,0.995462,0.019315,,35.756667
+plain,baseline,plain NSGA-II,tr_n20_m10_r1_k6_l3_s37,30,0.989775,0.024793,,21.33
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r1_k6_l3_s37,30,0.988566,0.026792,,12.353333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r1_k6_l3_s37,30,0.992175,0.022761,,46.78
+full,proposed,full algorithm,tr_n20_m10_r1_k6_l3_s53,30,0.987324,0.042652,,38.816667
+plain,baseline,plain NSGA-II,tr_n20_m10_r1_k6_l3_s53,30,0.968282,0.054038,,20.806667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r1_k6_l3_s53,30,0.979571,0.039568,,12.096667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r1_k6_l3_s53,30,0.989166,0.027442,,44.04
+full,proposed,full algorithm,tr_n20_m10_r1_k6_l3_s71,30,0.984631,0.035243,,37.15
+plain,baseline,plain NSGA-II,tr_n20_m10_r1_k6_l3_s71,30,0.978211,0.042817,,20.686667
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r1_k6_l3_s71,30,0.974684,0.048556,,11.253333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r1_k6_l3_s71,30,0.980591,0.045155,,46.03
+full,proposed,full algorithm,tr_n20_m10_r2_k6_l3_s11,30,0.969884,0.083573,,50.966667
+plain,baseline,plain NSGA-II,tr_n20_m10_r2_k6_l3_s11,30,0.926783,0.197527,,23.473333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r2_k6_l3_s11,30,0.920611,0.211709,,12.12
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r2_k6_l3_s11,30,0.921996,0.21139,,70.176667
+full,proposed,full algorithm,tr_n20_m10_r2_k6_l3_s23,30,0.988795,0.033573,,49.176667
+plain,baseline,plain NSGA-II,tr_n20_m10_r2_k6_l3_s23,30,0.981215,0.04866,,21.26
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r2_k6_l3_s23,30,0.984405,0.041298,,12.31
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r2_k6_l3_s23,30,0.98837,0.03787,,62.853333
+full,proposed,full algorithm,tr_n20_m10_r2_k6_l3_s37,30,0.99576,0.014339,,56.086667
+plain,baseline,plain NSGA-II,tr_n20_m10_r2_k6_l3_s37,30,0.995001,0.015202,,24.113333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r2_k6_l3_s37,30,0.994311,0.01822,,14.166667
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r2_k6_l3_s37,30,0.996919,0.015483,,76.736667
+full,proposed,full algorithm,tr_n20_m10_r2_k6_l3_s53,30,0.978115,0.046428,,47.22
+plain,baseline,plain NSGA-II,tr_n20_m10_r2_k6_l3_s53,30,0.964566,0.054207,,20.283333
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r2_k6_l3_s53,30,0.96783,0.051457,,12.25
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r2_k6_l3_s53,30,0.984397,0.034374,,54.933333
+full,proposed,full algorithm,tr_n20_m10_r2_k6_l3_s71,30,0.990263,0.033798,,50.45
+plain,baseline,plain NSGA-II,tr_n20_m10_r2_k6_l3_s71,30,0.986721,0.035275,,24.83
+moeadE,baseline,"MOEA/D, equal evals",tr_n20_m10_r2_k6_l3_s71,30,0.988477,0.035815,,15.323333
+moeadT,baseline,"MOEA/D, equal time",tr_n20_m10_r2_k6_l3_s71,30,0.993669,0.031759,,62.37
+full,proposed,full algorithm,tr_n30_m03_r1_k8_l4_s11,30,0.997938,0.010169,,93.686667
+plain,baseline,plain NSGA-II,tr_n30_m03_r1_k8_l4_s11,30,0.996951,0.01043,,45.43
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r1_k8_l4_s11,30,0.996451,0.011971,,37.926667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r1_k8_l4_s11,30,0.998112,0.009281,,105.053333
+full,proposed,full algorithm,tr_n30_m03_r1_k8_l4_s23,30,0.999939,0.007263,,92.5
+plain,baseline,plain NSGA-II,tr_n30_m03_r1_k8_l4_s23,30,0.999906,0.009325,,56.75
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r1_k8_l4_s23,30,0.999725,0.020419,,75.21
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r1_k8_l4_s23,30,0.999764,0.019741,,93.35
+full,proposed,full algorithm,tr_n30_m03_r1_k8_l4_s37,30,0.99918,0.011456,,54.593333
+plain,baseline,plain NSGA-II,tr_n30_m03_r1_k8_l4_s37,30,0.997931,0.014608,,32.84
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r1_k8_l4_s37,30,0.998392,0.020377,,28.936667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r1_k8_l4_s37,30,0.999082,0.015665,,60.33
+full,proposed,full algorithm,tr_n30_m03_r1_k8_l4_s53,30,0.997669,0.024832,,38.906667
+plain,baseline,plain NSGA-II,tr_n30_m03_r1_k8_l4_s53,30,0.997073,0.026657,,28.136667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r1_k8_l4_s53,30,0.997863,0.022641,,25.093333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r1_k8_l4_s53,30,0.998626,0.01871,,39.85
+full,proposed,full algorithm,tr_n30_m03_r1_k8_l4_s71,30,0.999595,0.010764,,51.046667
+plain,baseline,plain NSGA-II,tr_n30_m03_r1_k8_l4_s71,30,0.999686,0.010096,,30.556667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r1_k8_l4_s71,30,0.999403,0.022408,,27.533333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r1_k8_l4_s71,30,0.999651,0.01626,,52.83
+full,proposed,full algorithm,tr_n30_m03_r2_k8_l4_s11,30,0.984778,0.042079,,32.626667
+plain,baseline,plain NSGA-II,tr_n30_m03_r2_k8_l4_s11,30,0.977546,0.044148,,21.656667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r2_k8_l4_s11,30,0.961998,0.0834,,13.196667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r2_k8_l4_s11,30,0.978544,0.054648,,33.46
+full,proposed,full algorithm,tr_n30_m03_r2_k8_l4_s23,30,0.998687,0.013064,,71.876667
+plain,baseline,plain NSGA-II,tr_n30_m03_r2_k8_l4_s23,30,0.991423,0.030848,,31.88
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r2_k8_l4_s23,30,0.990541,0.031346,,21.886667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r2_k8_l4_s23,30,0.991483,0.030818,,85.663333
+full,proposed,full algorithm,tr_n30_m03_r2_k8_l4_s37,30,0.994475,0.019824,,49.083333
+plain,baseline,plain NSGA-II,tr_n30_m03_r2_k8_l4_s37,30,0.99227,0.022012,,27.0
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r2_k8_l4_s37,30,0.993964,0.023388,,19.256667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r2_k8_l4_s37,30,0.99641,0.018447,,60.27
+full,proposed,full algorithm,tr_n30_m03_r2_k8_l4_s53,30,0.995883,0.016027,,41.62
+plain,baseline,plain NSGA-II,tr_n30_m03_r2_k8_l4_s53,30,0.994033,0.016578,,25.476667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r2_k8_l4_s53,30,0.993344,0.019889,,14.436667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r2_k8_l4_s53,30,0.996212,0.014204,,49.983333
+full,proposed,full algorithm,tr_n30_m03_r2_k8_l4_s71,30,0.998994,0.009444,,41.23
+plain,baseline,plain NSGA-II,tr_n30_m03_r2_k8_l4_s71,30,0.998049,0.013326,,23.07
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m03_r2_k8_l4_s71,30,0.997094,0.017412,,14.98
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m03_r2_k8_l4_s71,30,0.998749,0.013121,,45.63
+full,proposed,full algorithm,tr_n30_m05_r1_k8_l4_s11,30,0.996207,0.018493,,50.766667
+plain,baseline,plain NSGA-II,tr_n30_m05_r1_k8_l4_s11,30,0.99347,0.020678,,28.376667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r1_k8_l4_s11,30,0.994413,0.021314,,17.92
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r1_k8_l4_s11,30,0.999316,0.008691,,58.27
+full,proposed,full algorithm,tr_n30_m05_r1_k8_l4_s23,30,0.997873,0.01208,,60.483333
+plain,baseline,plain NSGA-II,tr_n30_m05_r1_k8_l4_s23,30,0.997592,0.012743,,33.213333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r1_k8_l4_s23,30,0.997468,0.011588,,23.286667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r1_k8_l4_s23,30,0.99849,0.010789,,71.54
+full,proposed,full algorithm,tr_n30_m05_r1_k8_l4_s37,30,0.996043,0.028335,,46.81
+plain,baseline,plain NSGA-II,tr_n30_m05_r1_k8_l4_s37,30,0.994186,0.031067,,29.553333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r1_k8_l4_s37,30,0.992152,0.041519,,20.56
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r1_k8_l4_s37,30,0.995453,0.028535,,52.38
+full,proposed,full algorithm,tr_n30_m05_r1_k8_l4_s53,30,0.996837,0.014138,,31.073333
+plain,baseline,plain NSGA-II,tr_n30_m05_r1_k8_l4_s53,30,0.996407,0.01508,,21.486667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r1_k8_l4_s53,30,0.995952,0.014167,,12.526667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r1_k8_l4_s53,30,0.997305,0.013259,,34.34
+full,proposed,full algorithm,tr_n30_m05_r1_k8_l4_s71,30,0.999924,0.004245,,44.676667
+plain,baseline,plain NSGA-II,tr_n30_m05_r1_k8_l4_s71,30,0.99983,0.005483,,27.046667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r1_k8_l4_s71,30,0.999001,0.009896,,24.97
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r1_k8_l4_s71,30,0.999414,0.007158,,47.226667
+full,proposed,full algorithm,tr_n30_m05_r2_k8_l4_s11,30,0.997202,0.015334,,71.153333
+plain,baseline,plain NSGA-II,tr_n30_m05_r2_k8_l4_s11,30,0.995442,0.018215,,29.223333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r2_k8_l4_s11,30,0.993304,0.022412,,17.503333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r2_k8_l4_s11,30,0.997649,0.013346,,98.466667
+full,proposed,full algorithm,tr_n30_m05_r2_k8_l4_s23,30,0.990113,0.029209,,77.85
+plain,baseline,plain NSGA-II,tr_n30_m05_r2_k8_l4_s23,30,0.978649,0.040604,,30.77
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r2_k8_l4_s23,30,0.979104,0.042721,,21.713333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r2_k8_l4_s23,30,0.986954,0.030654,,88.016667
+full,proposed,full algorithm,tr_n30_m05_r2_k8_l4_s37,30,0.989864,0.020172,,68.616667
+plain,baseline,plain NSGA-II,tr_n30_m05_r2_k8_l4_s37,30,0.984916,0.03151,,28.393333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r2_k8_l4_s37,30,0.988431,0.027766,,18.79
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r2_k8_l4_s37,30,0.993253,0.019038,,98.606667
+full,proposed,full algorithm,tr_n30_m05_r2_k8_l4_s53,30,0.976567,0.053906,,57.85
+plain,baseline,plain NSGA-II,tr_n30_m05_r2_k8_l4_s53,30,0.962825,0.063158,,26.53
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r2_k8_l4_s53,30,0.961247,0.063941,,16.52
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r2_k8_l4_s53,30,0.978229,0.044243,,69.38
+full,proposed,full algorithm,tr_n30_m05_r2_k8_l4_s71,30,0.992981,0.049209,,40.116667
+plain,baseline,plain NSGA-II,tr_n30_m05_r2_k8_l4_s71,30,0.98789,0.055291,,22.213333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m05_r2_k8_l4_s71,30,0.987019,0.057657,,12.883333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m05_r2_k8_l4_s71,30,0.991077,0.054796,,45.673333
+full,proposed,full algorithm,tr_n30_m10_r1_k8_l4_s11,30,0.999314,0.010323,,83.213333
+plain,baseline,plain NSGA-II,tr_n30_m10_r1_k8_l4_s11,30,0.999085,0.011064,,30.476667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r1_k8_l4_s11,30,0.998975,0.011339,,21.02
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r1_k8_l4_s11,30,0.999654,0.006888,,111.706667
+full,proposed,full algorithm,tr_n30_m10_r1_k8_l4_s23,30,0.986903,0.034127,,94.683333
+plain,baseline,plain NSGA-II,tr_n30_m10_r1_k8_l4_s23,30,0.981012,0.041758,,31.653333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r1_k8_l4_s23,30,0.981794,0.044007,,22.903333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r1_k8_l4_s23,30,0.992007,0.026985,,117.456667
+full,proposed,full algorithm,tr_n30_m10_r1_k8_l4_s37,30,0.983965,0.020715,,111.13
+plain,baseline,plain NSGA-II,tr_n30_m10_r1_k8_l4_s37,30,0.98224,0.020345,,37.126667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r1_k8_l4_s37,30,0.992628,0.020184,,27.45
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r1_k8_l4_s37,30,0.996082,0.015531,,198.266667
+full,proposed,full algorithm,tr_n30_m10_r1_k8_l4_s53,30,0.995744,0.028877,,73.726667
+plain,baseline,plain NSGA-II,tr_n30_m10_r1_k8_l4_s53,30,0.991511,0.032555,,26.02
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r1_k8_l4_s53,30,0.993044,0.030038,,17.153333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r1_k8_l4_s53,30,0.99727,0.017657,,93.483333
+full,proposed,full algorithm,tr_n30_m10_r1_k8_l4_s71,30,0.979992,0.043621,,63.573333
+plain,baseline,plain NSGA-II,tr_n30_m10_r1_k8_l4_s71,30,0.975525,0.052303,,27.886667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r1_k8_l4_s71,30,0.979696,0.048848,,17.71
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r1_k8_l4_s71,30,0.98411,0.042153,,87.28
+full,proposed,full algorithm,tr_n30_m10_r2_k8_l4_s11,30,0.994447,0.017086,,84.95
+plain,baseline,plain NSGA-II,tr_n30_m10_r2_k8_l4_s11,30,0.992341,0.020491,,28.056667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r2_k8_l4_s11,30,0.990099,0.025998,,17.116667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r2_k8_l4_s11,30,0.99584,0.019602,,145.44
+full,proposed,full algorithm,tr_n30_m10_r2_k8_l4_s23,30,0.981878,0.038124,,100.233333
+plain,baseline,plain NSGA-II,tr_n30_m10_r2_k8_l4_s23,30,0.97352,0.039781,,30.293333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r2_k8_l4_s23,30,0.977884,0.03381,,20.346667
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r2_k8_l4_s23,30,0.988899,0.022536,,146.693333
+full,proposed,full algorithm,tr_n30_m10_r2_k8_l4_s37,30,0.989055,0.027071,,107.796667
+plain,baseline,plain NSGA-II,tr_n30_m10_r2_k8_l4_s37,30,0.984948,0.030724,,30.863333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r2_k8_l4_s37,30,0.985852,0.029448,,21.243333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r2_k8_l4_s37,30,0.99564,0.017469,,157.093333
+full,proposed,full algorithm,tr_n30_m10_r2_k8_l4_s53,30,0.978401,0.047639,,77.816667
+plain,baseline,plain NSGA-II,tr_n30_m10_r2_k8_l4_s53,30,0.965506,0.055549,,26.603333
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r2_k8_l4_s53,30,0.969567,0.051827,,16.58
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r2_k8_l4_s53,30,0.98406,0.031623,,92.926667
+full,proposed,full algorithm,tr_n30_m10_r2_k8_l4_s71,30,0.996517,0.017242,,70.693333
+plain,baseline,plain NSGA-II,tr_n30_m10_r2_k8_l4_s71,30,0.995707,0.016643,,26.026667
+moeadE,baseline,"MOEA/D, equal evals",tr_n30_m10_r2_k8_l4_s71,30,0.991745,0.023279,,17.053333
+moeadT,baseline,"MOEA/D, equal time",tr_n30_m10_r2_k8_l4_s71,30,0.996273,0.0144,,99.746667
+full,proposed,full algorithm,tr_n40_m03_r1_k10_l5_s11,30,0.998796,0.008871,0.066003,196.893333
+plain,baseline,plain NSGA-II,tr_n40_m03_r1_k10_l5_s11,30,0.998224,0.009808,0.208892,99.146667
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r1_k10_l5_s11,30,0.99756,0.014277,0.187106,86.7
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r1_k10_l5_s11,30,0.998566,0.012155,0.081561,217.623333
+full,proposed,full algorithm,tr_n40_m03_r1_k10_l5_s23,10,0.993473,0.019201,0.22052,617.43
+plain,baseline,plain NSGA-II,tr_n40_m03_r1_k10_l5_s23,10,0.989944,0.022722,0.281522,215.46
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r1_k10_l5_s23,10,0.989212,0.024515,0.281522,226.39
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r1_k10_l5_s23,10,0.992223,0.020314,0.279206,621.8
+full,proposed,full algorithm,tr_n40_m03_r1_k10_l5_s37,10,0.999973,0.00598,-0.0,83.82
+plain,baseline,plain NSGA-II,tr_n40_m03_r1_k10_l5_s37,10,0.999955,0.005255,-0.0,43.99
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r1_k10_l5_s37,10,0.999859,0.01019,-0.0,47.31
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r1_k10_l5_s37,10,0.999909,0.008374,-0.0,88.46
+full,proposed,full algorithm,tr_n40_m03_r1_k10_l5_s53,10,0.999742,0.007359,0.0,115.6
+plain,baseline,plain NSGA-II,tr_n40_m03_r1_k10_l5_s53,10,0.999455,0.009208,0.078349,53.28
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r1_k10_l5_s53,10,0.998047,0.012438,0.064461,55.82
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r1_k10_l5_s53,10,0.998943,0.01142,0.046071,122.95
+full,proposed,full algorithm,tr_n40_m03_r1_k10_l5_s71,10,0.993965,0.019056,0.01768,69.05
+plain,baseline,plain NSGA-II,tr_n40_m03_r1_k10_l5_s71,10,0.989756,0.023952,0.397242,42.12
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r1_k10_l5_s71,10,0.99195,0.019159,0.298968,38.03
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r1_k10_l5_s71,10,0.993377,0.017674,0.279215,70.03
+full,proposed,full algorithm,tr_n40_m03_r2_k10_l5_s11,10,0.995489,0.012272,0.290799,76.49
+plain,baseline,plain NSGA-II,tr_n40_m03_r2_k10_l5_s11,10,0.989094,0.016083,0.972562,33.98
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r2_k10_l5_s11,10,0.990145,0.018994,0.891103,27.09
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r2_k10_l5_s11,10,0.992393,0.015189,0.749038,84.52
+full,proposed,full algorithm,tr_n40_m03_r2_k10_l5_s23,10,0.996858,0.016881,0.060883,167.3
+plain,baseline,plain NSGA-II,tr_n40_m03_r2_k10_l5_s23,10,0.981469,0.06543,3.123458,88.7
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r2_k10_l5_s23,10,0.984661,0.05411,2.421941,79.7
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r2_k10_l5_s23,10,0.989983,0.038756,1.416249,175.58
+full,proposed,full algorithm,tr_n40_m03_r2_k10_l5_s37,10,0.995216,0.021705,-0.0,65.18
+plain,baseline,plain NSGA-II,tr_n40_m03_r2_k10_l5_s37,10,0.991476,0.030497,-0.0,33.45
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r2_k10_l5_s37,10,0.985849,0.03473,-0.0,25.72
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r2_k10_l5_s37,10,0.99053,0.028492,-0.0,73.78
+full,proposed,full algorithm,tr_n40_m03_r2_k10_l5_s53,10,0.994424,0.013115,0.019332,97.95
+plain,baseline,plain NSGA-II,tr_n40_m03_r2_k10_l5_s53,10,0.991263,0.015023,1.035746,43.57
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r2_k10_l5_s53,10,0.991055,0.015891,0.53622,30.95
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r2_k10_l5_s53,10,0.996042,0.010056,0.121419,116.6
+full,proposed,full algorithm,tr_n40_m03_r2_k10_l5_s71,10,0.985517,0.033234,0.09096,54.2
+plain,baseline,plain NSGA-II,tr_n40_m03_r2_k10_l5_s71,10,0.978851,0.037739,0.869355,31.92
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m03_r2_k10_l5_s71,10,0.980015,0.038418,0.634902,22.2
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m03_r2_k10_l5_s71,10,0.988519,0.028618,0.341863,58.43
+full,proposed,full algorithm,tr_n40_m05_r1_k10_l5_s11,10,0.998756,0.008277,0.0,102.69
+plain,baseline,plain NSGA-II,tr_n40_m05_r1_k10_l5_s11,10,0.998482,0.010597,0.0,44.83
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r1_k10_l5_s11,10,0.997503,0.010256,0.0,35.68
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r1_k10_l5_s11,10,0.999154,0.006282,0.0,113.42
+full,proposed,full algorithm,tr_n40_m05_r1_k10_l5_s23,10,0.993998,0.022492,0.128739,138.77
+plain,baseline,plain NSGA-II,tr_n40_m05_r1_k10_l5_s23,10,0.988972,0.028745,0.554156,45.22
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r1_k10_l5_s23,10,0.991416,0.02703,0.233268,41.93
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r1_k10_l5_s23,10,0.995599,0.018438,0.131868,155.71
+full,proposed,full algorithm,tr_n40_m05_r1_k10_l5_s37,30,0.998034,0.012821,0.009323,69.443333
+plain,baseline,plain NSGA-II,tr_n40_m05_r1_k10_l5_s37,30,0.996023,0.015516,0.148921,30.213333
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r1_k10_l5_s37,30,0.996645,0.014498,0.102379,22.983333
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r1_k10_l5_s37,30,0.998059,0.01054,0.078807,78.046667
+full,proposed,full algorithm,tr_n40_m05_r1_k10_l5_s53,10,0.998362,0.010288,-0.0,82.9
+plain,baseline,plain NSGA-II,tr_n40_m05_r1_k10_l5_s53,10,0.998123,0.012985,0.019797,39.09
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r1_k10_l5_s53,10,0.997862,0.014204,0.004399,33.41
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r1_k10_l5_s53,10,0.998414,0.010919,-0.0,91.86
+full,proposed,full algorithm,tr_n40_m05_r1_k10_l5_s71,10,0.984634,0.037828,0.402259,52.72
+plain,baseline,plain NSGA-II,tr_n40_m05_r1_k10_l5_s71,10,0.979552,0.044813,1.102348,32.81
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r1_k10_l5_s71,10,0.982649,0.037597,0.788485,23.65
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r1_k10_l5_s71,10,0.987468,0.032967,0.646139,57.76
+full,proposed,full algorithm,tr_n40_m05_r2_k10_l5_s11,10,0.995608,0.020014,0.0,126.6
+plain,baseline,plain NSGA-II,tr_n40_m05_r2_k10_l5_s11,10,0.993749,0.020005,0.106217,41.43
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r2_k10_l5_s11,10,0.991833,0.021881,0.159105,28.09
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r2_k10_l5_s11,10,0.996557,0.016075,0.050292,162.55
+full,proposed,full algorithm,tr_n40_m05_r2_k10_l5_s23,10,0.990552,0.017492,0.024945,118.36
+plain,baseline,plain NSGA-II,tr_n40_m05_r2_k10_l5_s23,10,0.986811,0.021439,0.620676,28.89
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r2_k10_l5_s23,10,0.98843,0.018972,0.512118,21.84
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r2_k10_l5_s23,10,0.993342,0.012332,0.240768,138.11
+full,proposed,full algorithm,tr_n40_m05_r2_k10_l5_s37,10,0.989776,0.015984,0.080474,112.26
+plain,baseline,plain NSGA-II,tr_n40_m05_r2_k10_l5_s37,10,0.986312,0.017939,1.150838,42.83
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r2_k10_l5_s37,10,0.99088,0.032094,0.99035,30.09
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r2_k10_l5_s37,10,0.994564,0.020875,0.837728,133.26
+full,proposed,full algorithm,tr_n40_m05_r2_k10_l5_s53,10,0.995675,0.01593,-0.0,164.92
+plain,baseline,plain NSGA-II,tr_n40_m05_r2_k10_l5_s53,10,0.994309,0.019263,0.081636,46.37
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r2_k10_l5_s53,10,0.994518,0.021856,0.003293,35.29
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r2_k10_l5_s53,10,0.997035,0.015677,-0.0,184.12
+full,proposed,full algorithm,tr_n40_m05_r2_k10_l5_s71,10,0.98925,0.036234,0.102781,115.38
+plain,baseline,plain NSGA-II,tr_n40_m05_r2_k10_l5_s71,10,0.982855,0.04032,1.855064,36.72
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m05_r2_k10_l5_s71,10,0.981015,0.042075,1.92247,26.86
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m05_r2_k10_l5_s71,10,0.988049,0.036812,1.576768,140.02
+full,proposed,full algorithm,tr_n40_m10_r1_k10_l5_s11,10,0.993169,0.017575,0.743229,145.05
+plain,baseline,plain NSGA-II,tr_n40_m10_r1_k10_l5_s11,10,0.988737,0.027177,3.202581,40.79
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r1_k10_l5_s11,10,0.991016,0.025091,1.848787,29.52
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r1_k10_l5_s11,10,0.995442,0.018723,1.15597,188.0
+full,proposed,full algorithm,tr_n40_m10_r1_k10_l5_s23,10,0.990182,0.01828,0.035256,99.83
+plain,baseline,plain NSGA-II,tr_n40_m10_r1_k10_l5_s23,10,0.989038,0.019577,0.94535,36.25
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r1_k10_l5_s23,10,0.991897,0.019608,0.46875,26.31
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r1_k10_l5_s23,10,0.995893,0.013827,0.081839,111.13
+full,proposed,full algorithm,tr_n40_m10_r1_k10_l5_s37,10,0.993173,0.017219,0.046904,158.82
+plain,baseline,plain NSGA-II,tr_n40_m10_r1_k10_l5_s37,10,0.991277,0.020334,1.238394,42.96
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r1_k10_l5_s37,10,0.992007,0.015922,0.96735,32.49
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r1_k10_l5_s37,10,0.99613,0.01144,0.484105,222.37
+full,proposed,full algorithm,tr_n40_m10_r1_k10_l5_s53,10,0.988582,0.032649,0.131358,129.19
+plain,baseline,plain NSGA-II,tr_n40_m10_r1_k10_l5_s53,10,0.968828,0.044259,1.376344,39.53
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r1_k10_l5_s53,10,0.977735,0.036598,0.975619,30.21
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r1_k10_l5_s53,10,0.992626,0.029711,0.385127,150.19
+full,proposed,full algorithm,tr_n40_m10_r1_k10_l5_s71,10,0.966754,0.052423,0.327882,121.53
+plain,baseline,plain NSGA-II,tr_n40_m10_r1_k10_l5_s71,10,0.943715,0.076468,2.590806,32.35
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r1_k10_l5_s71,10,0.959804,0.056949,1.74106,25.21
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r1_k10_l5_s71,10,0.982734,0.040006,0.76856,140.64
+full,proposed,full algorithm,tr_n40_m10_r2_k10_l5_s11,10,0.989951,0.026256,0.324523,144.94
+plain,baseline,plain NSGA-II,tr_n40_m10_r2_k10_l5_s11,10,0.92432,0.100588,8.748652,35.3
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r2_k10_l5_s11,10,0.91024,0.114862,9.849863,23.2
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r2_k10_l5_s11,10,0.925142,0.102763,8.865849,224.89
+full,proposed,full algorithm,tr_n40_m10_r2_k10_l5_s23,10,0.994939,0.02105,0.108194,175.44
+plain,baseline,plain NSGA-II,tr_n40_m10_r2_k10_l5_s23,10,0.951774,0.072411,6.487542,34.98
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r2_k10_l5_s23,10,0.958589,0.06428,5.354238,27.64
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r2_k10_l5_s23,10,0.969644,0.050299,4.059841,224.54
+full,proposed,full algorithm,tr_n40_m10_r2_k10_l5_s37,10,0.983695,0.033769,0.248282,184.72
+plain,baseline,plain NSGA-II,tr_n40_m10_r2_k10_l5_s37,10,0.972032,0.045439,1.755087,42.16
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r2_k10_l5_s37,10,0.982209,0.031573,0.423039,32.69
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r2_k10_l5_s37,10,0.991661,0.021481,0.248626,222.68
+full,proposed,full algorithm,tr_n40_m10_r2_k10_l5_s53,30,0.977526,0.038507,0.901211,172.86
+plain,baseline,plain NSGA-II,tr_n40_m10_r2_k10_l5_s53,30,0.963313,0.048396,3.405468,42.806667
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r2_k10_l5_s53,30,0.964469,0.047611,2.782161,32.69
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r2_k10_l5_s53,30,0.982015,0.031648,1.927145,198.173333
+full,proposed,full algorithm,tr_n40_m10_r2_k10_l5_s71,10,0.984256,0.032051,0.741344,124.82
+plain,baseline,plain NSGA-II,tr_n40_m10_r2_k10_l5_s71,10,0.969847,0.047341,2.695931,33.91
+moeadE,baseline,"MOEA/D, equal evals",tr_n40_m10_r2_k10_l5_s71,10,0.974105,0.047143,1.764061,25.21
+moeadT,baseline,"MOEA/D, equal time",tr_n40_m10_r2_k10_l5_s71,10,0.983822,0.032396,1.387955,150.93
+full,proposed,full algorithm,tr_n50_m03_r1_k12_l6_s11,30,0.999096,0.006861,0.0,355.556667
+plain,baseline,plain NSGA-II,tr_n50_m03_r1_k12_l6_s11,30,0.998794,0.00727,0.0,152.19
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r1_k12_l6_s11,30,0.997971,0.008123,0.0,174.77
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r1_k12_l6_s11,30,0.99886,0.006445,0.0,360.72
+full,proposed,full algorithm,tr_n50_m03_r1_k12_l6_s23,10,0.998459,0.010111,0.0,431.1
+plain,baseline,plain NSGA-II,tr_n50_m03_r1_k12_l6_s23,10,0.99777,0.01034,0.083436,169.48
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r1_k12_l6_s23,10,0.99739,0.009306,0.010208,170.19
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r1_k12_l6_s23,10,0.998498,0.007387,0.002481,440.94
+full,proposed,full algorithm,tr_n50_m03_r1_k12_l6_s37,10,0.997353,0.009778,0.02964,239.05
+plain,baseline,plain NSGA-II,tr_n50_m03_r1_k12_l6_s37,10,0.992855,0.016484,0.258515,125.69
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r1_k12_l6_s37,10,0.994504,0.014513,0.151321,118.3
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r1_k12_l6_s37,10,0.996265,0.010207,0.115171,246.03
+full,proposed,full algorithm,tr_n50_m03_r1_k12_l6_s53,10,0.996514,0.009649,0.882033,879.51
+plain,baseline,plain NSGA-II,tr_n50_m03_r1_k12_l6_s53,10,0.98658,0.024278,1.834348,536.54
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r1_k12_l6_s53,10,0.988198,0.020532,1.33975,733.92
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r1_k12_l6_s53,10,0.989192,0.019208,1.325333,883.95
+full,proposed,full algorithm,tr_n50_m03_r1_k12_l6_s71,10,0.996924,0.016824,0.001349,973.04
+plain,baseline,plain NSGA-II,tr_n50_m03_r1_k12_l6_s71,10,0.996277,0.018174,0.023313,299.54
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r1_k12_l6_s71,10,0.995236,0.021334,0.014277,333.12
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r1_k12_l6_s71,10,0.997014,0.018982,0.00844,985.38
+full,proposed,full algorithm,tr_n50_m03_r2_k12_l6_s11,10,0.992488,0.021967,0.0,130.67
+plain,baseline,plain NSGA-II,tr_n50_m03_r2_k12_l6_s11,10,0.988156,0.030923,0.306497,63.06
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r2_k12_l6_s11,10,0.987305,0.027535,0.380984,51.07
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r2_k12_l6_s11,10,0.993214,0.017436,0.162574,137.32
+full,proposed,full algorithm,tr_n50_m03_r2_k12_l6_s23,10,0.99441,0.013127,0.081866,186.18
+plain,baseline,plain NSGA-II,tr_n50_m03_r2_k12_l6_s23,10,0.990276,0.017218,0.821378,57.71
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r2_k12_l6_s23,10,0.992093,0.016484,0.615837,46.82
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r2_k12_l6_s23,10,0.99519,0.011486,0.42065,211.79
+full,proposed,full algorithm,tr_n50_m03_r2_k12_l6_s37,10,0.995339,0.015063,0.339204,893.04
+plain,baseline,plain NSGA-II,tr_n50_m03_r2_k12_l6_s37,10,0.993033,0.019683,0.38122,131.38
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r2_k12_l6_s37,10,0.994453,0.016131,0.380689,128.56
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r2_k12_l6_s37,10,0.997246,0.009906,0.380689,960.53
+full,proposed,full algorithm,tr_n50_m03_r2_k12_l6_s53,10,0.991757,0.015564,0.460422,155.34
+plain,baseline,plain NSGA-II,tr_n50_m03_r2_k12_l6_s53,10,0.987354,0.019899,1.305334,55.98
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r2_k12_l6_s53,10,0.985241,0.027013,0.982303,43.4
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r2_k12_l6_s53,10,0.991679,0.020727,0.642547,183.79
+full,proposed,full algorithm,tr_n50_m03_r2_k12_l6_s71,10,0.994909,0.021198,0.011053,353.27
+plain,baseline,plain NSGA-II,tr_n50_m03_r2_k12_l6_s71,10,0.989458,0.02181,0.526365,95.31
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m03_r2_k12_l6_s71,10,0.990108,0.02294,0.462885,83.06
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m03_r2_k12_l6_s71,10,0.996171,0.019009,0.12991,373.63
+full,proposed,full algorithm,tr_n50_m05_r1_k12_l6_s11,10,0.976443,0.045702,0.25855,149.38
+plain,baseline,plain NSGA-II,tr_n50_m05_r1_k12_l6_s11,10,0.959784,0.068925,1.233411,55.59
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r1_k12_l6_s11,10,0.964966,0.055053,0.881794,49.24
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r1_k12_l6_s11,10,0.976677,0.043171,0.662344,152.8
+full,proposed,full algorithm,tr_n50_m05_r1_k12_l6_s23,10,0.991983,0.029165,0.846196,424.29
+plain,baseline,plain NSGA-II,tr_n50_m05_r1_k12_l6_s23,10,0.98796,0.037929,1.100481,158.97
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r1_k12_l6_s23,10,0.983773,0.037483,0.908461,157.15
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r1_k12_l6_s23,10,0.988522,0.032485,0.884768,432.08
+full,proposed,full algorithm,tr_n50_m05_r1_k12_l6_s37,10,0.996574,0.011109,0.0,194.15
+plain,baseline,plain NSGA-II,tr_n50_m05_r1_k12_l6_s37,10,0.994907,0.013556,0.090241,119.0
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r1_k12_l6_s37,10,0.995005,0.012697,0.0,102.95
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r1_k12_l6_s37,10,0.996497,0.010437,0.0,205.57
+full,proposed,full algorithm,tr_n50_m05_r1_k12_l6_s53,30,0.998965,0.0059,0.016122,134.65
+plain,baseline,plain NSGA-II,tr_n50_m05_r1_k12_l6_s53,30,0.997863,0.007913,0.320966,52.216667
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r1_k12_l6_s53,30,0.997653,0.009254,0.248486,42.186667
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r1_k12_l6_s53,30,0.998865,0.006766,0.137147,173.2
+full,proposed,full algorithm,tr_n50_m05_r1_k12_l6_s71,10,0.993749,0.019979,0.007808,338.16
+plain,baseline,plain NSGA-II,tr_n50_m05_r1_k12_l6_s71,10,0.985294,0.027841,0.847181,136.83
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r1_k12_l6_s71,10,0.98814,0.025301,0.318941,147.02
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r1_k12_l6_s71,10,0.992858,0.020174,0.069664,344.52
+full,proposed,full algorithm,tr_n50_m05_r2_k12_l6_s11,10,0.988603,0.02668,0.375673,256.74
+plain,baseline,plain NSGA-II,tr_n50_m05_r2_k12_l6_s11,10,0.98178,0.030629,2.726668,66.74
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r2_k12_l6_s11,10,0.979797,0.038861,2.168196,51.61
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r2_k12_l6_s11,10,0.989494,0.028368,1.77345,295.7
+full,proposed,full algorithm,tr_n50_m05_r2_k12_l6_s23,10,0.991425,0.018432,0.042677,315.38
+plain,baseline,plain NSGA-II,tr_n50_m05_r2_k12_l6_s23,10,0.984665,0.023077,1.057863,55.3
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r2_k12_l6_s23,10,0.981622,0.032057,0.695647,46.94
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r2_k12_l6_s23,10,0.989484,0.022712,0.335896,370.69
+full,proposed,full algorithm,tr_n50_m05_r2_k12_l6_s37,10,0.989576,0.02089,0.008253,352.43
+plain,baseline,plain NSGA-II,tr_n50_m05_r2_k12_l6_s37,10,0.987412,0.021161,0.60675,59.98
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r2_k12_l6_s37,10,0.990837,0.017371,0.569282,50.87
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r2_k12_l6_s37,10,0.995165,0.012012,0.176944,433.77
+full,proposed,full algorithm,tr_n50_m05_r2_k12_l6_s53,10,0.989673,0.02425,0.011534,200.9
+plain,baseline,plain NSGA-II,tr_n50_m05_r2_k12_l6_s53,10,0.98183,0.031525,0.694419,59.67
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r2_k12_l6_s53,10,0.977893,0.03567,0.589754,44.85
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r2_k12_l6_s53,10,0.987893,0.027783,0.169729,237.01
+full,proposed,full algorithm,tr_n50_m05_r2_k12_l6_s71,10,0.99079,0.019234,0.422492,209.62
+plain,baseline,plain NSGA-II,tr_n50_m05_r2_k12_l6_s71,10,0.983337,0.029777,1.340163,54.6
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m05_r2_k12_l6_s71,10,0.985706,0.026357,0.966723,45.13
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m05_r2_k12_l6_s71,10,0.99213,0.01722,0.793864,223.68
+full,proposed,full algorithm,tr_n50_m10_r1_k12_l6_s11,10,0.990828,0.018276,0.392042,219.6
+plain,baseline,plain NSGA-II,tr_n50_m10_r1_k12_l6_s11,10,0.986708,0.023675,2.269429,60.19
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r1_k12_l6_s11,10,0.983623,0.025314,1.903582,48.64
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r1_k12_l6_s11,10,0.991363,0.016908,1.420936,262.02
+full,proposed,full algorithm,tr_n50_m10_r1_k12_l6_s23,10,0.996612,0.009625,0.0,304.21
+plain,baseline,plain NSGA-II,tr_n50_m10_r1_k12_l6_s23,10,0.994703,0.010818,0.905426,65.63
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r1_k12_l6_s23,10,0.991384,0.019784,1.018795,53.02
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r1_k12_l6_s23,10,0.996417,0.012374,0.558229,366.05
+full,proposed,full algorithm,tr_n50_m10_r1_k12_l6_s37,10,0.991688,0.017515,0.401952,241.59
+plain,baseline,plain NSGA-II,tr_n50_m10_r1_k12_l6_s37,10,0.985252,0.022932,1.87016,56.48
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r1_k12_l6_s37,10,0.984795,0.026773,1.649638,43.7
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r1_k12_l6_s37,10,0.99337,0.016149,0.869428,320.64
+full,proposed,full algorithm,tr_n50_m10_r1_k12_l6_s53,10,0.986272,0.026777,0.150335,202.54
+plain,baseline,plain NSGA-II,tr_n50_m10_r1_k12_l6_s53,10,0.97223,0.046164,1.075066,50.09
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r1_k12_l6_s53,10,0.981127,0.029881,0.879647,43.11
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r1_k12_l6_s53,10,0.9886,0.025407,0.748657,215.64
+full,proposed,full algorithm,tr_n50_m10_r1_k12_l6_s71,10,0.976425,0.041084,0.009048,432.61
+plain,baseline,plain NSGA-II,tr_n50_m10_r1_k12_l6_s71,10,0.970759,0.046172,0.363266,67.79
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r1_k12_l6_s71,10,0.971318,0.037752,0.306202,62.39
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r1_k12_l6_s71,10,0.987779,0.027903,0.024663,495.89
+full,proposed,full algorithm,tr_n50_m10_r2_k12_l6_s11,10,0.980799,0.036621,0.375672,454.78
+plain,baseline,plain NSGA-II,tr_n50_m10_r2_k12_l6_s11,10,0.963607,0.05017,4.314099,62.35
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r2_k12_l6_s11,10,0.971265,0.045244,2.363151,54.57
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r2_k12_l6_s11,10,0.986742,0.031027,1.451106,523.71
+full,proposed,full algorithm,tr_n50_m10_r2_k12_l6_s23,10,0.98926,0.026226,0.173587,325.18
+plain,baseline,plain NSGA-II,tr_n50_m10_r2_k12_l6_s23,10,0.97399,0.035259,3.552802,49.22
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r2_k12_l6_s23,10,0.978032,0.03129,2.480401,38.44
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r2_k12_l6_s23,10,0.992606,0.015169,1.274588,395.63
+full,proposed,full algorithm,tr_n50_m10_r2_k12_l6_s37,10,0.983688,0.027005,0.364407,335.21
+plain,baseline,plain NSGA-II,tr_n50_m10_r2_k12_l6_s37,10,0.970519,0.039234,2.250755,55.9
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r2_k12_l6_s37,10,0.976829,0.030876,1.210785,45.81
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r2_k12_l6_s37,10,0.991389,0.01708,0.67634,392.65
+full,proposed,full algorithm,tr_n50_m10_r2_k12_l6_s53,10,0.98077,0.035322,0.464057,419.73
+plain,baseline,plain NSGA-II,tr_n50_m10_r2_k12_l6_s53,10,0.968572,0.055229,2.041579,64.78
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r2_k12_l6_s53,10,0.971903,0.042325,1.440056,57.1
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r2_k12_l6_s53,10,0.988376,0.025121,1.051122,468.38
+full,proposed,full algorithm,tr_n50_m10_r2_k12_l6_s71,30,0.980438,0.04758,0.316555,431.433333
+plain,baseline,plain NSGA-II,tr_n50_m10_r2_k12_l6_s71,30,0.96394,0.057723,2.353975,65.153333
+moeadE,baseline,"MOEA/D, equal evals",tr_n50_m10_r2_k12_l6_s71,30,0.960485,0.059064,1.764368,57.95
+moeadT,baseline,"MOEA/D, equal time",tr_n50_m10_r2_k12_l6_s71,30,0.980933,0.035128,0.994594,484.22

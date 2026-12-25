@@ -1,0 +1,7 @@
+scenario_group,scenario_code,label,scope,implementation_status,model_mapping,notes
+consumer,S1,fixed consumer fee,consumer checkout,IMPLEMENTED_AS_PLATFORM_BASE_FEE,base_fee,Uses observed fee candidates; not asserted platform-wide
+consumer,S2,free shipping threshold,consumer checkout,IMPLEMENTED,free,Threshold candidates are empirically informed
+consumer,S3,seller-varying free threshold,consumer checkout,APPROXIMATED_WITH_PLATFORM_PROFILES,platform profile,Each seller profile is represented as a separate v0.5 platform because v0.5 has no seller index
+seller,S4,order-value tiered logistics fee,seller logistics,DATA_ONLY_NOT_IN_OBJECTIVE,none,Kept separate from consumer objective
+seller,S5,desi-based logistics tariff,seller logistics,DATA_ONLY_INCOMPLETE_TARIFF,none,Only starting values were available; no full curve is fabricated
+mixed,S6,mixed consumer and seller policies,two-perspective analysis,DATA_ONLY,none,Run consumer model and seller sensitivity separately; do not add both charges to one objective

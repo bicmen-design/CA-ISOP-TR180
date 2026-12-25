@@ -1,0 +1,13 @@
+﻿instance,size,platforms,depots_per_platform,stratum,original_carbon_stage1_gap,original_anchor_solver_s,grid_target,grid_recorded,grid_optimal,grid_time_limit,grid_infeasible,grid_inf_or_unbd,grid_other,grid_feasible,sampled_nondominated,grid_wall_s,grid_budget_s,status
+tr_n10_m03_r1_k4_l2_s11,10,3,1,low,0.0,1.757,3,3,3,0,0,0,0,3,3,1.062,405.0,COMPLETE
+tr_n10_m05_r2_k4_l2_s71,10,5,2,intermediate,0.014745894669507079,243.279,9,9,6,3,0,0,0,8,4,181.314,405.0,COMPLETE
+tr_n10_m10_r2_k4_l2_s71,10,10,2,high,0.290388986897142,243.187,9,9,7,2,0,0,0,8,5,105.283,405.0,COMPLETE
+tr_n20_m03_r1_k6_l3_s11,20,3,1,low,0.0,8.313,3,3,3,0,0,0,0,3,3,9.515,1080.0,COMPLETE
+tr_n20_m10_r2_k6_l3_s71,20,10,2,intermediate,0.09961693146003552,372.252,9,9,6,3,0,0,0,7,6,411.718,1080.0,COMPLETE
+tr_n20_m05_r1_k6_l3_s53,20,5,1,high,0.3550962460468066,370.517,9,9,4,5,0,0,0,7,4,601.299,1080.0,COMPLETE
+tr_n40_m03_r1_k10_l5_s11,40,3,1,low,0.0004168193992394534,1300.201,9,9,5,4,0,0,0,9,3,1983.687,3240.0,COMPLETE
+tr_n40_m10_r2_k10_l5_s53,40,10,2,intermediate,0.2458320815385837,782.85,9,9,4,5,0,0,0,7,7,1822.58,3240.0,COMPLETE
+tr_n40_m05_r1_k10_l5_s37,40,5,1,high,0.48120755465761944,643.657,9,9,5,4,0,0,0,6,5,1452.31,3240.0,COMPLETE
+tr_n50_m03_r1_k12_l6_s11,50,3,1,low,0.030002206429118373,1977.61,9,9,3,6,0,0,0,7,4,3601.985,5400.0,COMPLETE
+tr_n50_m10_r2_k12_l6_s71,50,10,2,intermediate,0.31171447978089717,2070.958,9,9,4,5,0,0,0,8,7,3136.673,5400.0,COMPLETE
+tr_n50_m05_r1_k12_l6_s53,50,5,1,high,0.6174733942606087,2701.275,9,9,3,6,0,0,0,7,5,3603.53,5400.0,COMPLETE
